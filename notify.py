@@ -42,6 +42,32 @@ def send(text):
             time.sleep(3)
 
 
+SUMMARY_STATE = BASE / "last_summary.json"
+
+
+def already_summarized(media_id):
+    """True if we already pinged about this exact post.
+
+    daily-post fires 6x/day and series-post 3x/day (primary + backup +
+    last-resort per slot) and the workflow always runs this step on
+    success -- including a no-op firing that found the slot already
+    posted. Without this check, every one of those no-op firings
+    re-announces the SAME last post, which is why one real post could
+    show up as several identical Telegram messages in a row.
+    """
+    if not SUMMARY_STATE.exists():
+        return False
+    try:
+        prev = json.loads(SUMMARY_STATE.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return False
+    return prev.get("media_id") == media_id
+
+
+def remember_summary(media_id):
+    SUMMARY_STATE.write_text(json.dumps({"media_id": media_id}), encoding="utf-8")
+
+
 def post_summary():
     logf = BASE / "log.jsonl"
     posts = [json.loads(l) for l in logf.read_text(encoding="utf-8").splitlines()
@@ -50,15 +76,20 @@ def post_summary():
         send("⚠️ Daily run finished but no post was logged.")
         return
     p = posts[-1]
+    media_id = p.get("media_id", "?")
+    if already_summarized(media_id):
+        print(f"already summarized media {media_id} — suppressing duplicate")
+        return
     msg = (f"✅ Posted today's {p.get('format', 'post')}\n"
            f"Topic: {p.get('topic', '?')}\n"
-           f"Media ID: {p.get('media_id', '?')}")
+           f"Media ID: {media_id}")
     today = datetime.date.today()
     if today.weekday() == 6:
         rep = BASE / "reports" / f"week-{today.isocalendar()[1]}.md"
         if rep.exists():
             msg += "\n\n📊 WEEKLY REPORT\n" + rep.read_text(encoding="utf-8")
     send(msg)
+    remember_summary(media_id)
 
 
 ALERT_STATE = BASE / "last_alert.json"
