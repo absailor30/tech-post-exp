@@ -879,6 +879,22 @@
       "category": "coding",
       "note": "",
       "quickstart": "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "day": 56,
+      "media_id": "18073683176606052",
+      "opening": "fresh_update",
+      "date": "2026-11-29",
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "stars": 136567,
+      "license": "MIT",
+      "language": "C++",
+      "category": "local",
+      "note": "",
+      "quickstart": ""
     }
   ],
   "skipped": [
