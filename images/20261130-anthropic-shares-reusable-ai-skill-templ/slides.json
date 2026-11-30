@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Teach Claude new tricks",
+      "kicker": "Repo 57 of 100",
+      "say": "Bet you didn't know you could add ready-made this tool to Claude for specific tasks."
+    },
+    {
+      "kind": "content",
+      "headline": "Pre-built this tool for Claude",
+      "body": "Folders of instructions that teach Claude repeatable tasks",
+      "say": "This repo holds folders of instructions that teach Claude how to handle specific tasks like creating branded documents or analyzing data your way.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "202,570 GitHub stars",
+      "body": "Written in Python \u00b7 Since September 2025",
+      "say": "It has over 200 thousand stars on GitHub.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Test before relying on them",
+      "body": "Implementations may differ from Claude's actual behaviour",
+      "say": "The README warns these are for demonstration only and may behave differently than Claude's built-in features, so test thoroughly first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 57 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
