@@ -911,6 +911,22 @@
       "category": "skills",
       "note": "Anthropic's official public repository of Agent Skills for Claude",
       "quickstart": ""
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "day": 58,
+      "media_id": "18493286071112520",
+      "opening": "real_quick",
+      "date": "2026-12-01",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": 95017,
+      "license": "Apache-2.0",
+      "language": "Go",
+      "category": "rag",
+      "note": "",
+      "quickstart": "git clone https://github.com/infiniflow/ragflow.git"
     }
   ],
   "skipped": [
