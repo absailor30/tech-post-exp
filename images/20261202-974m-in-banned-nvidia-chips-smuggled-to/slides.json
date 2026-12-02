@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "How $974M in banned AI chips reached China",
+      "kicker": "CHIP SMUGGLING",
+      "say": "How $974M in banned AI chips reached China"
+    },
+    {
+      "kind": "content",
+      "headline": "Four federal cases, eleven people charged",
+      "body": "Prosecutors filed cases from Nov 2025 to Oct 2026 naming $974M in diverted Nvidia chips and servers.",
+      "say": "Four federal cases, eleven people charged. Prosecutors filed cases from Nov 2025 to Oct 2026 naming $974M in diverted Nvidia chips and servers.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Same three-step scheme every time",
+      "body": "Front company buys chips, forged papers hide real buyer, Southeast Asia broker reroutes boxes to China.",
+      "say": "Same three-step scheme every time. Front company buys chips, forged papers hide real buyer, Southeast Asia broker reroutes boxes to China.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "A Tampa real estate firm moved 400 A100 chips",
+      "body": "Janford Realtor LLC collected $3.89M from China, shipped through Malaysia and Thailand before agents stopped a second H200 shipment.",
+      "say": "A Tampa real estate firm moved 400 A100 chips. Janford Realtor LLC collected $3.89M from China, shipped through Malaysia and Thailand before agents stopped a second H200 shipment.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Supermicro case hit $2.5B in server sales",
+      "body": "Three executives sold servers to a pass-through firm that forwarded $510M in restricted B200 and H200 chips to China.",
+      "say": "Supermicro case hit $2.5B in server sales. Three executives sold servers to a pass-through firm that forwarded $510M in restricted B200 and H200 chips to China.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Why this matters to you",
+      "body": "Chip controls shape what AI tools you can access and how fast they improve. Follow for the real story.",
+      "say": "Why this matters to you. Chip controls shape what AI tools you can access and how fast they improve. Follow for the real story."
+    }
+  ]
+}
