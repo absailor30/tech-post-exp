@@ -927,6 +927,22 @@
       "category": "rag",
       "note": "",
       "quickstart": "git clone https://github.com/infiniflow/ragflow.git"
+    },
+    {
+      "repo": "hpcaitech/Open-Sora",
+      "day": 59,
+      "media_id": "18006949199807832",
+      "opening": "something_cool",
+      "date": "2026-12-02",
+      "name": "hpcaitech/Open-Sora",
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "description": "Open-Sora: Democratizing Efficient Video Production for All",
+      "stars": 29973,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "video",
+      "note": "",
+      "quickstart": "git clone https://github.com/Dao-AILab/flash-attention # 4f0640d5\ncd flash-attention/hopper\npython setup.py install"
     }
   ],
   "skipped": [
