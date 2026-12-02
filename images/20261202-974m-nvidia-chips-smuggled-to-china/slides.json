@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "$974M in banned AI chips reached China. Here's the route.",
+      "kicker": "CHIP SMUGGLING",
+      "say": "$974M in banned AI chips reached China. Here's the route."
+    },
+    {
+      "kind": "content",
+      "headline": "Four federal cases, one pattern",
+      "body": "Prosecutors charged 11 people across cases filed Nov 2025 to Oct 2026, naming $974M in diverted chips and servers.",
+      "say": "Four federal cases, one pattern. Prosecutors charged 11 people across cases filed Nov 2025 to Oct 2026, naming $974M in diverted chips and servers.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Three steps every ring used",
+      "body": "Shell company buys chips legally. Fake paperwork names a phantom buyer. Southeast Asia broker reroutes boxes to China.",
+      "say": "Three steps every ring used. Shell company buys chips legally. Fake paperwork names a phantom buyer. Southeast Asia broker reroutes boxes to China.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "A Tampa real estate firm moved 400 A100s",
+      "body": "Janford Realtor LLC collected $3.89M from China, shipped chips through Malaysia and Thailand before agents stopped a second H200 shipment.",
+      "say": "A Tampa real estate firm moved 400 A100s. Janford Realtor LLC collected $3.89M from China, shipped chips through Malaysia and Thailand before agents stopped a second H200 shipment.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Two guilty pleas, 20-year max sentences",
+      "body": "Alan Hsu admitted guilt in the $160M Hao Global case. Export Control Reform Act carries up to 20 years plus smuggling and laundering counts.",
+      "say": "Two guilty pleas, 20-year max sentences. Alan Hsu admitted guilt in the $160M Hao Global case. Export Control Reform Act carries up to 20 years plus smuggling and laundering counts.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI news that matters",
+      "body": "We explain what AI shifts mean for your money, job, and privacy \u2014 no code required.",
+      "say": "Follow for AI news that matters. We explain what AI shifts mean for your money, job, and privacy \u2014 no code required."
+    }
+  ]
+}
