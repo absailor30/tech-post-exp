@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Generate Videos from Text and Images",
+      "kicker": "Repo 59 of 100",
+      "say": "Okay, here's something cool. You can create high-quality videos from text or images efficiently."
+    },
+    {
+      "kind": "content",
+      "headline": "Creates videos from text or images",
+      "body": "Supports multiple aspect ratios and resolutions up to 768 pixels for text-to-video and image-to-video generation.",
+      "say": "This tool creates videos from text or images, supporting multiple aspect ratios up to 768 pixels.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "29,973 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Python \u00b7 Since February 2024",
+      "say": "It has over 20 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Active development, check license first",
+      "body": "Under active development with version branches; read the Apache-2.0 license before commercial use.",
+      "say": "It is under active development with multiple version branches; read the license before commercial use.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 59 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
