@@ -943,6 +943,22 @@
       "category": "video",
       "note": "",
       "quickstart": "git clone https://github.com/Dao-AILab/flash-attention # 4f0640d5\ncd flash-attention/hopper\npython setup.py install"
+    },
+    {
+      "repo": "openai/codex",
+      "day": 60,
+      "media_id": "18096837500194319",
+      "opening": "under_a_minute",
+      "date": "2026-12-03",
+      "name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "stars": 137163,
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "category": "coding",
+      "note": "",
+      "quickstart": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
     }
   ],
   "skipped": [
