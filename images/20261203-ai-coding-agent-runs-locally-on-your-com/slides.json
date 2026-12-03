@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Run a coding agent on your computer",
+      "kicker": "Repo 60 of 100",
+      "say": "Here's one worth knowing... Lightweight coding agent that runs in your terminal."
+    },
+    {
+      "kind": "content",
+      "headline": "Runs coding agent locally",
+      "body": "This tool runs a coding agent locally on your computer.",
+      "say": "Runs coding agent locally. This tool runs a coding agent locally on your computer",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "137,163 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Rust \u00b7 Since April 2025",
+      "say": "It has over 130 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read the docs first",
+      "body": "Read the README and licence before using it.",
+      "say": "Read the docs first. Read the README and licence before using it",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 60 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
