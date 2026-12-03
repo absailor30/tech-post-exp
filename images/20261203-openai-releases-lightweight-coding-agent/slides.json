@@ -3,21 +3,21 @@
   "slides": [
     {
       "kind": "hook",
-      "headline": "Run a coding agent on your computer",
+      "headline": "Coding agent in your terminal",
       "kicker": "Repo 60 of 100",
-      "say": "Here's one worth knowing... Lightweight coding agent that runs in your terminal."
+      "say": "In under a minute, I'll show you a GitHub project that lets you run a lightweight coding agent in your terminal."
     },
     {
       "kind": "content",
-      "headline": "Runs coding agent locally",
-      "body": "This tool runs a coding agent locally on your computer.",
-      "say": "Runs coding agent locally. This tool runs a coding agent locally on your computer",
+      "headline": "Runs locally on your computer",
+      "body": "A coding agent from OpenAI that runs on your machine, not in the cloud.",
+      "say": "Runs locally on your computer. A coding agent from OpenAI that runs on your machine, not in the cloud",
       "idx": 2,
       "total": 5
     },
     {
       "kind": "content",
-      "headline": "137,163 GitHub stars",
+      "headline": "137,165 GitHub stars",
       "body": "Apache-2.0 licence \u00b7 Written in Rust \u00b7 Since April 2025",
       "say": "It has over 130 thousand stars on GitHub and uses the Apache-2.0 licence.",
       "idx": 3,
@@ -25,9 +25,9 @@
     },
     {
       "kind": "content",
-      "headline": "Read the docs first",
-      "body": "Read the README and licence before using it.",
-      "say": "Read the docs first. Read the README and licence before using it",
+      "headline": "Before you use it",
+      "body": "Read the README and check the licence first",
+      "say": "One last thing... read the README, and check the licence, before you rely on it.",
       "idx": 4,
       "total": 5
     },
