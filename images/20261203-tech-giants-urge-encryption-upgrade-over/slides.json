@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Eight AI giants just warned encryption may break",
+      "kicker": "Insider Alert",
+      "say": "Eight AI giants just warned encryption may break"
+    },
+    {
+      "kind": "content",
+      "headline": "Joint statement from Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare, Oracle",
+      "body": "All eight urge organizations to adopt post-quantum cryptography as soon as possible.",
+      "say": "Joint statement from Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare, Oracle. All eight urge organizations to adopt post-quantum cryptography as soon as possible.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "NSA says AI discoveries pose significant threat to cryptography",
+      "body": "Unspecified advances by leading AI companies triggered the urgent advisory.",
+      "say": "NSA says AI discoveries pose significant threat to cryptography. Unspecified advances by leading AI companies triggered the urgent advisory.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Cloudflare CEO: briefed on something big, calls it post-AI standards",
+      "body": "Matthew Prince says researchers acted responsibly but migration is urgent now.",
+      "say": "Cloudflare CEO: briefed on something big, calls it post-AI standards. Matthew Prince says researchers acted responsibly but migration is urgent now.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "UK cyber agency sets 2031 deadline for critical systems",
+      "body": "High-value data holders told to complete priority encryption upgrades by January 2031.",
+      "say": "UK cyber agency sets 2031 deadline for critical systems. High-value data holders told to complete priority encryption upgrades by January 2031.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Your data depends on this",
+      "body": "Follow for plain-English AI security updates that affect your privacy.",
+      "say": "Your data depends on this. Follow for plain-English AI security updates that affect your privacy."
+    }
+  ]
+}
