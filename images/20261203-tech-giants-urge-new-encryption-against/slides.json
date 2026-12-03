@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Is your encrypted data still safe?",
+      "kicker": "Security Alert",
+      "say": "Is your encrypted data still safe?"
+    },
+    {
+      "kind": "content",
+      "headline": "Eight tech giants sound alarm",
+      "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle back urgent encryption upgrade",
+      "say": "Eight tech giants sound alarm. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle back urgent encryption upgrade",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "NSA warns of AI threat to encryption",
+      "body": "Agency cites recent discoveries that could break systems protecting your data and infrastructure",
+      "say": "NSA warns of AI threat to encryption. Agency cites recent discoveries that could break systems protecting your data and infrastructure",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Anthropic models flagged encryption gaps",
+      "body": "Company says its AI found theoretical weaknesses in post-quantum standards, did not break them",
+      "say": "Anthropic models flagged encryption gaps. Company says its AI found theoretical weaknesses in post-quantum standards, did not break them",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Cloudflare CEO: this is no drill",
+      "body": "Matthew Prince urges immediate move to post-quantum, maybe post-AI, encryption standards",
+      "say": "Cloudflare CEO: this is no drill. Matthew Prince urges immediate move to post-quantum, maybe post-AI, encryption standards",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI security news",
+      "body": "We explain what AI means for your privacy and safety",
+      "say": "Follow for AI security news. We explain what AI means for your privacy and safety"
+    }
+  ]
+}
