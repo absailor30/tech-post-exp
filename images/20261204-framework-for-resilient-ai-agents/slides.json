@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Build AI agents that survive failures",
+      "kicker": "Repo 61 of 100",
+      "say": "Did you know you can now build AI agents that persist through failures and resume?"
+    },
+    {
+      "kind": "content",
+      "headline": "What it does",
+      "body": "Low-level framework for building stateful AI agents that persist through failures",
+      "say": "This tool lets you build AI agents that remember their work and keep going even when something breaks.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "45,798 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since August 2023",
+      "say": "It has over 40 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Before you use it",
+      "body": "Low-level framework; higher-level Deep Agents package also available",
+      "say": "This is a low-level framework, so it takes more setup. The README suggests a higher-level package called Deep Agents for quicker starts.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 61 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
