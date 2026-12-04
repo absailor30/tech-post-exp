@@ -3,15 +3,15 @@
   "slides": [
     {
       "kind": "hook",
-      "headline": "Build AI agents that survive failures",
+      "headline": "Build resilient AI agents that remember",
       "kicker": "Repo 61 of 100",
-      "say": "Did you know you can now build AI agents that persist through failures and resume?"
+      "say": "Did you know you can now build resilient AI agents that remember and recover?"
     },
     {
       "kind": "content",
-      "headline": "What it does",
-      "body": "Low-level framework for building stateful AI agents that persist through failures",
-      "say": "This tool lets you build AI agents that remember their work and keep going even when something breaks.",
+      "headline": "Low-level framework for stateful agents",
+      "body": "Build agents that persist through failures and run for extended periods",
+      "say": "This tool lets you build AI agents that keep working even when things go wrong, picking up exactly where they left off.",
       "idx": 2,
       "total": 5
     },
@@ -25,9 +25,9 @@
     },
     {
       "kind": "content",
-      "headline": "Before you use it",
-      "body": "Low-level framework; higher-level Deep Agents package also available",
-      "say": "This is a low-level framework, so it takes more setup. The README suggests a higher-level package called Deep Agents for quicker starts.",
+      "headline": "Read the README and license first",
+      "body": "Built for developers; integrates with LangChain but works standalone",
+      "say": "This is built for developers, so check the README and license first to see if it fits your needs.",
       "idx": 4,
       "total": 5
     },
