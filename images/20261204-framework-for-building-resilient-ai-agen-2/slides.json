@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Build resilient AI agents",
+      "kicker": "Repo 61 of 100",
+      "say": "Did you know you can now build resilient AI agents that remember and recover?"
+    },
+    {
+      "kind": "content",
+      "headline": "What it does",
+      "body": "Low-level framework for stateful agents that persist through failures and run for extended periods.",
+      "say": "This tool lets you build AI agents that remember their work and keep going even if something breaks.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "45,817 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since August 2023",
+      "say": "It has over 40 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Before you use it",
+      "body": "Low-level framework needing more setup; read the MIT licence first.",
+      "say": "This is a low level framework, so it takes more setup than higher level tools. Read the licence first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 61 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
