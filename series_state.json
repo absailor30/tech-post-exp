@@ -959,6 +959,22 @@
       "category": "coding",
       "note": "",
       "quickstart": "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+    },
+    {
+      "repo": "langchain-ai/langgraph",
+      "day": 61,
+      "media_id": "18097580030197375",
+      "opening": "did_you_know",
+      "date": "2026-12-04",
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Build resilient agents.",
+      "stars": 45798,
+      "license": "MIT",
+      "language": "Python",
+      "category": "agents",
+      "note": "",
+      "quickstart": "pip install -U langgraph"
     }
   ],
   "skipped": [
