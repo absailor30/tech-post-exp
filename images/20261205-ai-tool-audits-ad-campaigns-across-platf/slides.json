@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Audit ad spend across 12 platforms",
+      "kicker": "Repo 62 of 100",
+      "say": "I found a GitHub project that lets you audit ad campaigns across twelve platforms."
+    },
+    {
+      "kind": "content",
+      "headline": "Checks your ad accounts for waste",
+      "body": "Runs deterministic diagnostics on Google, Meta, and ten more platforms to find wasted spend and broken settings",
+      "say": "Checks your ad accounts for waste. Runs deterministic diagnostics on Google, Meta, and ten more platforms to find wasted spend and broken settings",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "11,548 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since February 2026",
+      "say": "It has over 10 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read-only unless you approve changes",
+      "body": "Read-only by default and never changes live accounts without your explicit approval and preview",
+      "say": "Read-only unless you approve changes. Read-only by default and never changes live accounts without your explicit approval and preview",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 62 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
