@@ -975,6 +975,22 @@
       "category": "agents",
       "note": "",
       "quickstart": "pip install -U langgraph"
+    },
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "day": 62,
+      "media_id": "18156769138535352",
+      "opening": "found_this",
+      "date": "2026-12-05",
+      "name": "AgriciDaniel/claude-ads",
+      "url": "https://github.com/AgriciDaniel/claude-ads",
+      "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
+      "stars": 11548,
+      "license": "MIT",
+      "language": "Python",
+      "category": "skills",
+      "note": "Claude Code skill for auditing and optimizing paid ad campaigns across platforms",
+      "quickstart": "git clone https://github.com/AgriciDaniel/claude-ads.git\ncd claude-ads\nbash install.sh --source=local"
     }
   ],
   "skipped": [
