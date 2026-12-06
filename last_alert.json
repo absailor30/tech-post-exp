@@ -1,1 +1,1 @@
-{"date": "2026-12-04", "key": "container failed: {'status_code': 'ERROR', 'id': '17914836171657526'}"}
+{"date": "2026-12-06", "key": "RuntimeError: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning returned no content (finish_reason=length)"}

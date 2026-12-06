@@ -991,6 +991,22 @@
       "category": "skills",
       "note": "Claude Code skill for auditing and optimizing paid ad campaigns across platforms",
       "quickstart": "git clone https://github.com/AgriciDaniel/claude-ads.git\ncd claude-ads\nbash install.sh --source=local"
+    },
+    {
+      "repo": "microsoft/qlib",
+      "day": 63,
+      "media_id": "18179605081456925",
+      "opening": "found_this",
+      "date": "2026-12-06",
+      "name": "microsoft/qlib",
+      "url": "https://github.com/microsoft/qlib",
+      "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
+      "stars": 50883,
+      "license": "MIT",
+      "language": "Python",
+      "category": "trading",
+      "note": "",
+      "quickstart": "pip install pyqlib"
     }
   ],
   "skipped": [
