@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI that runs your investment research",
+      "kicker": "Repo 63 of 100",
+      "say": "Here's one worth knowing... This tool is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from."
+    },
+    {
+      "kind": "content",
+      "headline": "Full research pipeline included",
+      "body": "It handles data, training, back-testing, and execution in one platform.",
+      "say": "Full research pipeline included. It handles data, training, back-testing, and execution in one platform",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "50,883 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since August 2020",
+      "say": "It has over 50 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read before using",
+      "body": "Unreleased changes may break saved models; read the migration guide first. This is for research, not financial advice.",
+      "say": "Read before using. Unreleased changes may break saved models; read the migration guide first. This is for research, not financial advice",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 63 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
