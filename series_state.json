@@ -1007,6 +1007,22 @@
       "category": "trading",
       "note": "",
       "quickstart": "pip install pyqlib"
+    },
+    {
+      "repo": "cline/cline",
+      "day": 64,
+      "media_id": "18118322804151597",
+      "opening": "proof_stars",
+      "date": "2026-12-07",
+      "name": "cline/cline",
+      "url": "https://github.com/cline/cline",
+      "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+      "stars": 72104,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "category": "coding",
+      "note": "",
+      "quickstart": "npm i -g cline"
     }
   ],
   "skipped": [
