@@ -1023,6 +1023,22 @@
       "category": "coding",
       "note": "",
       "quickstart": "npm i -g cline"
+    },
+    {
+      "repo": "openswarm-ai/openswarm",
+      "day": 65,
+      "media_id": "18121830520807082",
+      "opening": "stop_scrolling",
+      "date": "2026-12-08",
+      "name": "openswarm-ai/openswarm",
+      "url": "https://github.com/openswarm-ai/openswarm",
+      "description": "Signed builds of OpenSwarm",
+      "stars": 826,
+      "license": "NOASSERTION",
+      "language": "JavaScript",
+      "category": "agents",
+      "note": "Mission control/orchestrator for running/monitoring swarms of AI coding agents",
+      "quickstart": ""
     }
   ],
   "skipped": [
