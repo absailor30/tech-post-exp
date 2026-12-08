@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Repo holds signed builds for AI agent swarms",
+      "kicker": "Repo 65 of 100",
+      "say": "Stop scrolling... you can run and monitor swarms of AI coding agents."
+    },
+    {
+      "kind": "content",
+      "headline": "Signed builds for AI agent swarms",
+      "body": "This repository now only stores signed builds. Development moved elsewhere. Installed copies check here for updates.",
+      "say": "This repo now only holds signed builds. Development moved elsewhere. Your installed copy checks here for updates.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "826 GitHub stars",
+      "body": "Written in JavaScript \u00b7 Since March 2026",
+      "say": "It has over 0 thousand stars on GitHub.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read the license and terms first",
+      "body": "This is proprietary software. The license and terms of service at this tool.com apply before you use it.",
+      "say": "This is proprietary software. Check the license and terms at this tool.com before you use it.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 65 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
