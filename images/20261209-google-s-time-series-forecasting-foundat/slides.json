@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Forecast time series with AI",
+      "kicker": "Repo 66 of 100",
+      "say": "Here's one worth knowing... This tool (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting."
+    },
+    {
+      "kind": "content",
+      "headline": "What it does",
+      "body": "Google Research's pretrained model forecasts time series without task-specific training",
+      "say": "What it does. Google Research's pretrained model forecasts time series without task-specific training",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "36,100 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Python \u00b7 Since April 2024",
+      "say": "It has over 30 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Before you use it",
+      "body": "This open version is not an officially supported Google product",
+      "say": "Before you use it. This open version is not an officially supported Google product",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 66 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
