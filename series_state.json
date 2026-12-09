@@ -1039,6 +1039,22 @@
       "category": "agents",
       "note": "Mission control/orchestrator for running/monitoring swarms of AI coding agents",
       "quickstart": ""
+    },
+    {
+      "repo": "google-research/timesfm",
+      "day": 66,
+      "media_id": "18381864724209629",
+      "opening": "send_friend",
+      "date": "2026-12-09",
+      "name": "google-research/timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+      "stars": 36100,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "forecasting",
+      "note": "Google's pretrained time-series forecasting model. v2.5 is Apache-2.0; v3.0 weights are non-commercial.",
+      "quickstart": "git clone https://github.com/google-research/timesfm.git\n    cd timesfm"
     }
   ],
   "skipped": [
