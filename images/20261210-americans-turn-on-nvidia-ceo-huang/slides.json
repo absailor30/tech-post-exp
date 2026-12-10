@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Why just 1 dollar salary for AI's top boss?",
+      "kicker": "Public Trust",
+      "say": "Why just 1 dollar salary for AI's top boss?"
+    },
+    {
+      "kind": "content",
+      "headline": "Poll shows rising skepticism",
+      "body": "Reuters/Ipsos poll finds Americans sour on Huang and doubtful of AI overall.",
+      "say": "Poll shows rising skepticism. Reuters/Ipsos poll finds Americans sour on Huang and doubtful of AI overall.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Salary cut to one dollar",
+      "body": "Nvidia filed an 8-K cutting Huang's base pay to $1 through fiscal 2028.",
+      "say": "Salary cut to one dollar. Nvidia filed an 8-K cutting Huang's base pay to $1 through fiscal 2028.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "No bonuses or new stock",
+      "body": "Huang also gives up cash incentives and new equity grants for the same period.",
+      "say": "No bonuses or new stock. Huang also gives up cash incentives and new equity grants for the same period.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Deputies get massive stock grants",
+      "body": "Four executives receive $15 million each; interim CEO Kress gets $20 million more.",
+      "say": "Deputies get massive stock grants. Four executives receive $15 million each; interim CEO Kress gets $20 million more.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Trust in AI leadership?",
+      "body": "Follow for what AI power shifts mean for your wallet and privacy.",
+      "say": "Trust in AI leadership?. Follow for what AI power shifts mean for your wallet and privacy."
+    }
+  ]
+}
