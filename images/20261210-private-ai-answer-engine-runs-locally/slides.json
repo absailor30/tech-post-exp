@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Private AI Answers With Sources",
+      "kicker": "Repo 67 of 100",
+      "say": "What if I told you... you could get AI answers with cited sources on your own hardware?"
+    },
+    {
+      "kind": "content",
+      "headline": "Private AI Answer Engine",
+      "body": "Runs on your hardware, cites sources, keeps searches private",
+      "say": "This tool gives you AI answers with cited sources while running entirely on your own computer. Your searches stay private.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "38,480 GitHub stars",
+      "body": "MIT licence \u00b7 Written in TypeScript \u00b7 Since April 2024",
+      "say": "It has over 30 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Setup Required Before Searching",
+      "body": "Add API keys, choose models, connect SearxNG search engine",
+      "say": "Before using it, you will need to add your AI provider keys, pick your models, and connect a search engine.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 67 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
