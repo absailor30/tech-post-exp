@@ -1055,6 +1055,22 @@
       "category": "forecasting",
       "note": "Google's pretrained time-series forecasting model. v2.5 is Apache-2.0; v3.0 weights are non-commercial.",
       "quickstart": "git clone https://github.com/google-research/timesfm.git\n    cd timesfm"
+    },
+    {
+      "repo": "ItzCrazyKns/Perplexica",
+      "day": 67,
+      "media_id": "17980907649154922",
+      "opening": "what_if",
+      "date": "2026-12-10",
+      "name": "ItzCrazyKns/Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "description": "Vane is an AI-powered answering engine.",
+      "stars": 38480,
+      "license": "MIT",
+      "language": "TypeScript",
+      "category": "search",
+      "note": "Privacy-focused, self-hosted AI answering/search engine (Perplexity alternative)",
+      "quickstart": "docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest"
     }
   ],
   "skipped": [
