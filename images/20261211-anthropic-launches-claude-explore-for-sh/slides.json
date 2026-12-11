@@ -1,0 +1,49 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "3M custom GPTs failed. Anthropic tries company-only sharing.",
+      "kicker": "AI at Work",
+      "say": "3M custom GPTs failed. Anthropic tries company-only sharing."
+    },
+    {
+      "kind": "content",
+      "headline": "Claude Explore page launches today",
+      "body": "New beta page lets Team and Enterprise users discover artifacts colleagues built with Claude.",
+      "say": "Claude Explore page launches today. New beta page lets Team and Enterprise users discover artifacts colleagues built with Claude.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Artifacts are reusable mini-apps",
+      "body": "Documents, dashboards, and small tools created by describing what you want to Claude.",
+      "say": "Artifacts are reusable mini-apps. Documents, dashboards, and small tools created by describing what you want to Claude.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Different from OpenAI's public marketplace",
+      "body": "Company-only collections mean you don't sift through thousands of similar tools from strangers.",
+      "say": "Different from OpenAI's public marketplace. Company-only collections mean you don't sift through thousands of similar tools from strangers.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Limited rollout so far",
+      "body": "Web and desktop only, not mobile. Excludes EU, UK, and HIPAA organizations.",
+      "say": "Limited rollout so far. Web and desktop only, not mobile. Excludes EU, UK, and HIPAA organizations.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI workplace news",
+      "body": "We track the tools changing how teams work \u2014 no code required.",
+      "say": "Follow for AI workplace news. We track the tools changing how teams work \u2014 no code required."
+    }
+  ]
+}
