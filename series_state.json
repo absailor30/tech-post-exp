@@ -1071,6 +1071,22 @@
       "category": "search",
       "note": "Privacy-focused, self-hosted AI answering/search engine (Perplexity alternative)",
       "quickstart": "docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest"
+    },
+    {
+      "repo": "FujiwaraChoki/supoclip",
+      "day": 68,
+      "media_id": "18118635113191298",
+      "opening": "wait_what",
+      "date": "2026-12-11",
+      "name": "FujiwaraChoki/supoclip",
+      "url": "https://github.com/FujiwaraChoki/supoclip",
+      "description": "An open-source OpusClip alternative",
+      "stars": 4505,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "category": "video",
+      "note": "Open-source OpusClip alternative for AI-powered video clipping",
+      "quickstart": "git clone https://github.com/FujiwaraChoki/supoclip.git\ncd supoclip"
     }
   ],
   "skipped": [
