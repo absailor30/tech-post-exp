@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Clip long videos into viral shorts yourself",
+      "kicker": "Repo 68 of 100",
+      "say": "Here's one worth knowing... An open-source OpusClip alternative."
+    },
+    {
+      "kind": "content",
+      "headline": "Turns long videos into captioned clips",
+      "body": "AI picks best moments, crops to 9:16, adds word-synced subtitles and hook titles",
+      "say": "Turns long videos into captioned clips. AI picks best moments, crops to 9:16, adds word-synced subtitles and hook titles",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "4,505 GitHub stars",
+      "body": "Written in Python \u00b7 Since July 2025",
+      "say": "It has over 4 thousand stars on GitHub.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Companies need written permission for commercial use",
+      "body": "License allows noncommercial self-hosting only; teams and agencies must contact owner first",
+      "say": "Companies need written permission for commercial use. License allows noncommercial self-hosting only; teams and agencies must contact owner first",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 68 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
