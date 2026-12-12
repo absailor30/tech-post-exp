@@ -1087,6 +1087,22 @@
       "category": "video",
       "note": "Open-source OpusClip alternative for AI-powered video clipping",
       "quickstart": "git clone https://github.com/FujiwaraChoki/supoclip.git\ncd supoclip"
+    },
+    {
+      "repo": "openai/openai-agents-python",
+      "day": 69,
+      "media_id": "18157977151505015",
+      "opening": "wait_what",
+      "date": "2026-12-12",
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31167,
+      "license": "MIT",
+      "language": "Python",
+      "category": "agents",
+      "note": "",
+      "quickstart": "uv init\nuv add openai-agents"
     }
   ],
   "skipped": [
