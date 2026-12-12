@@ -1,0 +1,49 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "The #2 AI costs 4x less than #1",
+      "kicker": "AI Value",
+      "say": "The #2 AI costs 4x less than #1"
+    },
+    {
+      "kind": "content",
+      "headline": "OpenAI released GPT-6.3 Astra",
+      "body": "New model ranks second in intelligence, one point behind Claude Fable 5.2",
+      "say": "OpenAI released GPT-6.3 Astra. New model ranks second in intelligence, one point behind Claude Fable 5.2",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Four times cheaper per task",
+      "body": "Costs $6.13 per intelligence task versus $26.54 for the top model",
+      "say": "Four times cheaper per task. Costs $6.13 per intelligence task versus $26.54 for the top model",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Leads in science and warmth",
+      "body": "Tops science benchmarks at 83 percent and scores 81st percentile for warm tone",
+      "say": "Leads in science and warmth. Tops science benchmarks at 83 percent and scores 81st percentile for warm tone",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "But hallucinates more often",
+      "body": "Wrong-answer rate rose to 64 percent, higher than both its predecessor and Claude",
+      "say": "But hallucinates more often. Wrong-answer rate rose to 64 percent, higher than both its predecessor and Claude",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI that saves money",
+      "body": "We translate new models into what they mean for your wallet",
+      "say": "Follow for AI that saves money. We translate new models into what they mean for your wallet"
+    }
+  ]
+}
