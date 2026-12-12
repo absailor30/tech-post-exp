@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Build Multi-Agent Workflows Easily",
+      "kicker": "Repo 69 of 100",
+      "say": "Wait... you can create multi-agent workflows with a lightweight framework? Yes. You really can."
+    },
+    {
+      "kind": "content",
+      "headline": "What It Does",
+      "body": "A lightweight framework for building multi-agent workflows with LLMs",
+      "say": "This tool lets you build multi-agent workflows with LLMs.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "31,167 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since March 2025",
+      "say": "It has over 30 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Before You Use",
+      "body": "Requires Python 3.10 plus an OpenAI API key to run",
+      "say": "You need Python 3.10 and an OpenAI API key to run it.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 69 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
