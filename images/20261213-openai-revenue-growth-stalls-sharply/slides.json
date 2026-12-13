@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "November numbers just dropped. OpenAI missed almost everything.",
+      "kicker": "Story Open",
+      "say": "November numbers just dropped. OpenAI missed almost everything."
+    },
+    {
+      "kind": "content",
+      "headline": "Enterprise sales missed target by 42%",
+      "body": "Corporate customers grew only 1% month-over-month, per Wall Street Journal.",
+      "say": "Enterprise sales missed target by 42%. Corporate customers grew only 1% month-over-month, per Wall Street Journal.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Consumer subscriptions also fell short",
+      "body": "Consumer business grew 6%, but still below internal goals.",
+      "say": "Consumer subscriptions also fell short. Consumer business grew 6%, but still below internal goals.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Big spenders cut back sharply",
+      "body": "GitHub, Jane Street, and OpenRouter reduced spending significantly.",
+      "say": "Big spenders cut back sharply. GitHub, Jane Street, and OpenRouter reduced spending significantly.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Hopes now rest on new 6.3 Astra model",
+      "body": "After CEO admitted 6.2 had 'stuff people didn't like,' the new launch must deliver.",
+      "say": "Hopes now rest on new 6.3 Astra model. After CEO admitted 6.2 had 'stuff people didn't like,' the new launch must deliver.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI money reality checks",
+      "body": "We translate hype into what hits your wallet.",
+      "say": "Follow for AI money reality checks. We translate hype into what hits your wallet."
+    }
+  ]
+}
