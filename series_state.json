@@ -1103,6 +1103,22 @@
       "category": "agents",
       "note": "",
       "quickstart": "uv init\nuv add openai-agents"
+    },
+    {
+      "repo": "microsoft/graphrag",
+      "day": 70,
+      "media_id": "18096323039226624",
+      "opening": "one_project",
+      "date": "2026-12-13",
+      "name": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "description": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
+      "stars": 37024,
+      "license": "MIT",
+      "language": "Python",
+      "category": "rag",
+      "note": "",
+      "quickstart": ""
     }
   ],
   "skipped": [
