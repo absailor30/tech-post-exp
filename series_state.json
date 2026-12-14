@@ -1119,6 +1119,22 @@
       "category": "rag",
       "note": "",
       "quickstart": ""
+    },
+    {
+      "repo": "AI4Finance-Foundation/FinRL",
+      "day": 71,
+      "media_id": "17987041089128310",
+      "opening": "one_project",
+      "date": "2026-12-14",
+      "name": "AI4Finance-Foundation/FinRL",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL",
+      "description": "FinRL\u00ae:  Financial Reinforcement Learning. \ud83d\udd25",
+      "stars": 17306,
+      "license": "MIT",
+      "language": "Jupyter Notebook",
+      "category": "trading",
+      "note": "",
+      "quickstart": "pip install -e ."
     }
   ],
   "skipped": [
