@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI That Learns to Trade Stocks",
+      "kicker": "Repo 71 of 100",
+      "say": "Here's one worth knowing... This tool\u00ae: Financial Reinforcement Learning. \ud83d\udd25."
+    },
+    {
+      "kind": "content",
+      "headline": "What it does",
+      "body": "Lets you build AI agents that learn stock trading via reinforcement learning for education and research.",
+      "say": "This repo lets you build AI agents that learn to trade stocks using reinforcement learning. It's built for education and research, not live trading.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "17,306 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Jupyter Notebook \u00b7 Since July 2020",
+      "say": "It has over 10 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Before you start",
+      "body": "For research only \u2014 not financial advice. Creators recommend newer this tool-X for production. Read README and licence first.",
+      "say": "The README says this is for research only, not financial advice. The creators point to a newer version called this tool-X for production use. Read the README and licence first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 71 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
