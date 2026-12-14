@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Hong Kong AI scans 600 firms \u2014 what are they hunting?",
+      "kicker": "Government Surveillance",
+      "say": "Hong Kong AI scans 600 firms \u2014 what are they hunting?"
+    },
+    {
+      "kind": "content",
+      "headline": "Government orders AI security scans",
+      "body": "Hong Kong authorities will scan nearly 600 companies using AI, per China Labour Bulletin.",
+      "say": "Government orders AI security scans. Hong Kong authorities will scan nearly 600 companies using AI, per China Labour Bulletin.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Firms targeted not yet named",
+      "body": "Which sectors or companies face scans has not been disclosed publicly.",
+      "say": "Firms targeted not yet named. Which sectors or companies face scans has not been disclosed publicly.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "What the AI looks for unknown",
+      "body": "No details released on what threats or data the scans will search for.",
+      "say": "What the AI looks for unknown. No details released on what threats or data the scans will search for.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Precedent for wider AI monitoring",
+      "body": "If normalized, similar AI audits could spread to other cities and sectors.",
+      "say": "Precedent for wider AI monitoring. If normalized, similar AI audits could spread to other cities and sectors.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI policy updates",
+      "body": "We track how governments use AI on people and businesses.",
+      "say": "Follow for AI policy updates. We track how governments use AI on people and businesses."
+    }
+  ]
+}
