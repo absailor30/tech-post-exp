@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI talks to GitHub now",
+      "kicker": "Repo 72 of 100",
+      "say": "This GitHub project has been around since 2025, and it lets you connect AI tools to GitHub through natural language."
+    },
+    {
+      "kind": "content",
+      "headline": "Connects AI to GitHub directly",
+      "body": "Lets AI read code, manage issues, automate workflows by talking",
+      "say": "This tool connects AI assistants straight to GitHub. They can browse repositories, handle pull requests, and run workflows just by chatting.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "35,285 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Go \u00b7 Since March 2025",
+      "say": "It has over 30 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Local needs Docker, remote needs OAuth host",
+      "body": "Local version needs Docker; remote needs OAuth host support",
+      "say": "Before using it, know that the local version requires Docker running, and the remote version needs an MCP host that supports OAuth.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 72 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
