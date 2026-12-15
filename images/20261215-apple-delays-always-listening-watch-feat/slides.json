@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "The Apple delay you should cheer for",
+      "kicker": "Privacy Win",
+      "say": "The Apple delay you should cheer for"
+    },
+    {
+      "kind": "content",
+      "headline": "Siri Recap and Live Rewind postponed",
+      "body": "Apple pulled two always-listening Watch features from this year's release",
+      "say": "Siri Recap and Live Rewind postponed. Apple pulled two always-listening Watch features from this year's release",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "They turn your watch into a recorder",
+      "body": "Opt-in tools would summarize conversations and show 15-second transcripts",
+      "say": "They turn your watch into a recorder. Opt-in tools would summarize conversations and show 15-second transcripts",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Early versions make basic mistakes",
+      "body": "Siri Recap confuses TV audio with real conversations",
+      "say": "Early versions make basic mistakes. Siri Recap confuses TV audio with real conversations",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Delay protects people who never agreed",
+      "body": "Bystanders could be recorded without consent via your wrist",
+      "say": "Delay protects people who never agreed. Bystanders could be recorded without consent via your wrist",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Want privacy-first AI news?",
+      "body": "Follow for updates that protect you, not just hype",
+      "say": "Want privacy-first AI news?. Follow for updates that protect you, not just hype"
+    }
+  ]
+}
