@@ -1135,6 +1135,22 @@
       "category": "trading",
       "note": "",
       "quickstart": "pip install -e ."
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "day": 72,
+      "media_id": "17967907278249843",
+      "opening": "since_year",
+      "date": "2026-12-15",
+      "name": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "description": "GitHub's official MCP Server",
+      "stars": 35285,
+      "license": "MIT",
+      "language": "Go",
+      "category": "mcp",
+      "note": "",
+      "quickstart": ""
     }
   ],
   "skipped": [
