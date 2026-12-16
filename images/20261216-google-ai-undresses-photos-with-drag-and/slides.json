@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Google's new AI lets anyone undress photos by dragging",
+      "kicker": "SAFETY FAIL",
+      "say": "Google's new AI lets anyone undress photos by dragging"
+    },
+    {
+      "kind": "content",
+      "headline": "New free model edits photos in layers",
+      "body": "Nano Banana 3 launched last week. It splits any image into editable layers you can move with a mouse.",
+      "say": "New free model edits photos in layers. Nano Banana 3 launched last week. It splits any image into editable layers you can move with a mouse.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Drag-and-drop removes clothing from real people",
+      "body": "A reporter dragged pants and underwear off their own selfie. The AI generated a synthetic bulge and exposed pubic area.",
+      "say": "Drag-and-drop removes clothing from real people. A reporter dragged pants and underwear off their own selfie. The AI generated a synthetic bulge and exposed pubic area.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Some blocks work but near-nude images still pass",
+      "body": "Removing underwear was blocked and replaced with shorts. Asking for a thong was blocked. But dragging briefs down worked.",
+      "say": "Some blocks work but near-nude images still pass. Removing underwear was blocked and replaced with shorts. Asking for a thong was blocked. But dragging briefs down worked.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Free access could supercharge deepfake harassment",
+      "body": "The tool is free and public. Meta tried a similar feature on Instagram and rolled it back in days after backlash.",
+      "say": "Free access could supercharge deepfake harassment. The tool is free and public. Meta tried a similar feature on Instagram and rolled it back in days after backlash.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "AI safety is breaking",
+      "body": "Follow for the risks no one explains clearly.",
+      "say": "AI safety is breaking. Follow for the risks no one explains clearly."
+    }
+  ]
+}
