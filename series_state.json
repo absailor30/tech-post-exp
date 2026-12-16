@@ -1151,6 +1151,22 @@
       "category": "mcp",
       "note": "",
       "quickstart": ""
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "day": 73,
+      "media_id": "18113199065308278",
+      "opening": "imagine",
+      "date": "2026-12-16",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 164135,
+      "license": "MIT",
+      "language": "Python",
+      "category": "skills",
+      "note": "AI skill providing design intelligence for building UI/UX across platforms",
+      "quickstart": "npm install -g ui-ux-pro-max-cli@latest\nuipro uninstall"
     }
   ],
   "skipped": [
