@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI design help for any platform",
+      "kicker": "Repo 73 of 100",
+      "say": "Imagine if you could get AI design intelligence for professional UI UX across platforms. Well... you can."
+    },
+    {
+      "kind": "content",
+      "headline": "Design intelligence for every platform",
+      "body": "This tool gives AI powered design recommendations for 22 frameworks including React, iOS, and Flutter.",
+      "say": "This tool gives you AI powered design recommendations for twenty two frameworks including React, iOS, and Flutter.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "164,135 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since November 2025",
+      "say": "It has over 160 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Basic version lacks brand and asset tools",
+      "body": "The open version gives design rules only. Premium adds brand identity, logo design, and real image generation.",
+      "say": "The basic version gives design rules only. The premium version adds brand identity, logo design, and real image generation. Read the README and license first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 73 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
