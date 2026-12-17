@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Stop renting your intelligence",
+      "kicker": "Repo 74 of 100",
+      "say": "Here's one worth knowing... Stop renting your intelligence. Own it with this tool. Everything you need for a powerful local-first agent experience."
+    },
+    {
+      "kind": "content",
+      "headline": "Chat with docs using local AI",
+      "body": "Runs entirely on your computer, no cloud needed",
+      "say": "This tool lets you chat with your documents using AI agents that run right on your computer. No cloud, no accounts.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "69,326 GitHub stars",
+      "body": "MIT licence \u00b7 Written in JavaScript \u00b7 Since June 2023",
+      "say": "It has over 60 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Telemetry enabled by default, opt out",
+      "body": "Anonymous usage data collected unless you disable it",
+      "say": "One thing to know: it collects anonymous usage data by default. You can turn that off in the settings. Read the README and licence first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 74 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
