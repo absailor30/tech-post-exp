@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "High streets used to look unique. Now AI makes them identical.",
+      "kicker": "Before / After",
+      "say": "High streets used to look unique. Now AI makes them identical."
+    },
+    {
+      "kind": "content",
+      "headline": "Same aesthetic everywhere",
+      "body": "Bold brushstroke fonts, hyperreal burgers on black backgrounds now cover takeaway windows nationwide.",
+      "say": "Same aesthetic everywhere. Bold brushstroke fonts, hyperreal burgers on black backgrounds now cover takeaway windows nationwide.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Promises exceed reality",
+      "body": "Cornwall Christmas market ads showed a wonderland; visitors found picnic tables and a plastic tree.",
+      "say": "Promises exceed reality. Cornwall Christmas market ads showed a wonderland; visitors found picnic tables and a plastic tree.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Free tools drive the shift",
+      "body": "Shop owners ask local printers for a sign; printers use free AI image generators to deliver it instantly.",
+      "say": "Free tools drive the shift. Shop owners ask local printers for a sign; printers use free AI image generators to deliver it instantly.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Experts say it's not new",
+      "body": "Professor Lev Manovich notes AI copied decades of cheap food advertising, not invented a new style.",
+      "say": "Experts say it's not new. Professor Lev Manovich notes AI copied decades of cheap food advertising, not invented a new style.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Spot the AI slop",
+      "body": "Follow for how AI changes daily life, not just code.",
+      "say": "Spot the AI slop. Follow for how AI changes daily life, not just code."
+    }
+  ]
+}
