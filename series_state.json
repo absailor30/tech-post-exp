@@ -1167,6 +1167,22 @@
       "category": "skills",
       "note": "AI skill providing design intelligence for building UI/UX across platforms",
       "quickstart": "npm install -g ui-ux-pro-max-cli@latest\nuipro uninstall"
+    },
+    {
+      "repo": "mintplex-labs/anything-llm",
+      "day": 74,
+      "media_id": "17922139527501244",
+      "opening": "save_this",
+      "date": "2026-12-17",
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+      "stars": 69326,
+      "license": "MIT",
+      "language": "JavaScript",
+      "category": "chatui",
+      "note": "All-in-one local AI app for chatting with docs using agents and RAG",
+      "quickstart": ""
     }
   ],
   "skipped": [
