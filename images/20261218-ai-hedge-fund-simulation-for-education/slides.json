@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Test AI trading without real money",
+      "kicker": "Repo 75 of 100",
+      "say": "Quick question... would you like to simulate an this tool for education?"
+    },
+    {
+      "kind": "content",
+      "headline": "Simulates this tool decisions",
+      "body": "This tool lets you explore how AI agents would make trading choices using fake money and real market data.",
+      "say": "This tool simulates an this tool so you can see how AI agents make trading decisions without real money.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "65,150 GitHub stars",
+      "body": "MIT licence \u00b7 Written in Python \u00b7 Since November 2024",
+      "say": "It has over 60 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "For learning only not real trading",
+      "body": "The README states this is for education only, not investment advice, and the creator accepts no liability for losses.",
+      "say": "README says education only, not real trading, creator accepts no liability.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 75 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
