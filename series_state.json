@@ -1183,6 +1183,22 @@
       "category": "chatui",
       "note": "All-in-one local AI app for chatting with docs using agents and RAG",
       "quickstart": ""
+    },
+    {
+      "repo": "virattt/ai-hedge-fund",
+      "day": 75,
+      "media_id": "18036349154884277",
+      "opening": "quick_question",
+      "date": "2026-12-18",
+      "name": "virattt/ai-hedge-fund",
+      "url": "https://github.com/virattt/ai-hedge-fund",
+      "description": "An AI Hedge Fund Team",
+      "stars": 65150,
+      "license": "MIT",
+      "language": "Python",
+      "category": "trading",
+      "note": "",
+      "quickstart": "pipx install aihf"
     }
   ],
   "skipped": [
