@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "What nobody tells you about AI chip controls",
+      "kicker": "Insider Secret",
+      "say": ""
+    },
+    {
+      "kind": "content",
+      "headline": "Nvidia orders cloud providers to report violations",
+      "body": "Neoclouds must flag suspected export control breaches and vet downstream users of computing power.",
+      "say": "",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Advanced Blackwell chips found in Chinese hands",
+      "body": "US officials say restricted AI chips reached companies in China that legally cannot access them.",
+      "say": "",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "New rules may limit who gets AI compute",
+      "body": "Cloud providers now police access, which could restrict availability or raise prices for everyday AI tools.",
+      "say": "",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Senate grills Commerce Secretary over smuggling failures",
+      "body": "Bipartisan panel accused Lutnick of slow-walking enforcement; Nvidia CEO Jensen Huang also under scrutiny.",
+      "say": "",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI news that matters",
+      "body": "We translate policy shifts into what they mean for your phone, job, and wallet.",
+      "say": ""
+    }
+  ]
+}
