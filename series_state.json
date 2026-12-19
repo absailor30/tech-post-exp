@@ -1199,6 +1199,22 @@
       "category": "trading",
       "note": "",
       "quickstart": "pipx install aihf"
+    },
+    {
+      "repo": "Wan-Video/Wan2.1",
+      "day": 76,
+      "media_id": "18214285195370091",
+      "opening": "bet_you_didnt",
+      "date": "2026-12-19",
+      "name": "Wan-Video/Wan2.1",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "stars": 17749,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "video",
+      "note": "",
+      "quickstart": "git clone https://github.com/Wan-Video/Wan2.1.git\ncd Wan2.1"
     }
   ],
   "skipped": [
