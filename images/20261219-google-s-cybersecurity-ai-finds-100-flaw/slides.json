@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI finds 100+ security holes in 2 days",
+      "kicker": "Security Breakthrough",
+      "say": "AI finds 100+ security holes in 2 days"
+    },
+    {
+      "kind": "content",
+      "headline": "Google launches Gemini Titanium",
+      "body": "New AI model built specifically for cyber defense, not general chat",
+      "say": "Google launches Gemini Titanium. New AI model built specifically for cyber defense, not general chat",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Testers found 100+ unknown critical flaws",
+      "body": "Five security experts uncovered them in 48 hours using Titanium",
+      "say": "Testers found 100+ unknown critical flaws. Five security experts uncovered them in 48 hours using Titanium",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Access limited to vetted defenders only",
+      "body": "Critical infrastructure operators, governments, approved researchers get Titanium access",
+      "say": "Access limited to vetted defenders only. Critical infrastructure operators, governments, approved researchers get Titanium access",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Stronger shields for systems you use",
+      "body": "May mean better protection for banks, hospitals, power grids",
+      "say": "Stronger shields for systems you use. May mean better protection for banks, hospitals, power grids",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI safety news",
+      "body": "We explain what new AI means for your privacy and security",
+      "say": "Follow for AI safety news. We explain what new AI means for your privacy and security"
+    }
+  ]
+}
