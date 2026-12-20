@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "You're ignoring the chip smuggling",
+      "kicker": "dangerous mistake",
+      "say": "You're ignoring the chip smuggling"
+    },
+    {
+      "kind": "content",
+      "headline": "Lutnick says no risk",
+      "body": "He said he has no evidence Huang endangered national security",
+      "say": "Lutnick says no risk. He said he has no evidence Huang endangered national security",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Senators demanded yes or no",
+      "body": "Senator Blunt Rochester asked again if Huang put US at risk",
+      "say": "Senators demanded yes or no. Senator Blunt Rochester asked again if Huang put US at risk",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Megaspeed shipped chips to China",
+      "body": "Reports link banned Nvidia chips to Chinese data centers",
+      "say": "Megaspeed shipped chips to China. Reports link banned Nvidia chips to Chinese data centers",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Huang\u2019s aides may face indictment",
+      "body": "Lutnick said Alice Huang and Kang Wei could be indicted soon",
+      "say": "Huang\u2019s aides may face indictment. Lutnick said Alice Huang and Kang Wei could be indicted soon",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for real AI updates",
+      "body": "Stay informed on AI scandals and what they mean for you",
+      "say": "Follow for real AI updates. Stay informed on AI scandals and what they mean for you"
+    }
+  ]
+}
