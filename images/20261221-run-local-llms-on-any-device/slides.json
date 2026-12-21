@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Run AI models on any device?",
+      "kicker": "Repo 77 of 100",
+      "say": "Here's one worth knowing... This tool: Run Local LLMs on Any Device. Open-source and available for commercial use."
+    },
+    {
+      "kind": "content",
+      "headline": "Run local LLMs on any device",
+      "body": "Download app, no GPU or API needed; runs on Windows, macOS, Linux.",
+      "say": "Run local LLMs on any device. Download app, no GPU or API needed; runs on Windows, macOS, Linux",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "77,331 GitHub stars",
+      "body": "MIT licence \u00b7 Written in C++ \u00b7 Since March 2023",
+      "say": "It has over 70 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Check system requirements before installing",
+      "body": "Works on Windows, macOS, Linux; needs i3\u2011class CPU, Apple Silicon recommended.",
+      "say": "Check system requirements before installing. Works on Windows, macOS, Linux; needs i3\u2011class CPU, Apple Silicon recommended",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 77 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
