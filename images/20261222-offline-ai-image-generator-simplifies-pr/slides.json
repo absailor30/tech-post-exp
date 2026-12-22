@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Focus on prompting and generating",
+      "kicker": "Repo 78 of 100",
+      "say": "Here's one worth knowing... Focus on prompting and generating."
+    },
+    {
+      "kind": "content",
+      "headline": "What it does",
+      "body": "Built on Stable Diffusion XL, runs offline, open source, free",
+      "say": "What it does. Built on Stable Diffusion XL, runs offline, open source, free",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "54,145 GitHub stars",
+      "body": "GPL-3.0 licence \u00b7 Written in Python \u00b7 Since August 2023",
+      "say": "It has over 50 thousand stars on GitHub and uses the GPL-3.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "What to know",
+      "body": "Bug fixes only now, no plans to add newer model types",
+      "say": "What to know. Bug fixes only now, no plans to add newer model types",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 78 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
