@@ -1231,6 +1231,22 @@
       "category": "local",
       "note": "",
       "quickstart": "pip install gpt4all"
+    },
+    {
+      "repo": "lllyasviel/Fooocus",
+      "day": 78,
+      "media_id": "18000626493029170",
+      "opening": "real_quick",
+      "date": "2026-12-22",
+      "name": "lllyasviel/Fooocus",
+      "url": "https://github.com/lllyasviel/Fooocus",
+      "description": "Focus on prompting and generating",
+      "stars": 54145,
+      "license": "GPL-3.0",
+      "language": "Python",
+      "category": "image",
+      "note": "",
+      "quickstart": ""
     }
   ],
   "skipped": [
