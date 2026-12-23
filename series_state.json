@@ -1247,6 +1247,22 @@
       "category": "image",
       "note": "",
       "quickstart": ""
+    },
+    {
+      "repo": "stackblitz-labs/bolt.diy",
+      "day": 79,
+      "media_id": "18616899751070078",
+      "opening": "something_cool",
+      "date": "2026-12-23",
+      "name": "stackblitz-labs/bolt.diy",
+      "url": "https://github.com/stackblitz-labs/bolt.diy",
+      "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
+      "stars": 20234,
+      "license": "MIT",
+      "language": "TypeScript",
+      "category": "coding",
+      "note": "",
+      "quickstart": "git clone https://github.com/stackblitz-labs/bolt.diy.git\ncd bolt.diy\npnpm install"
     }
   ],
   "skipped": [
