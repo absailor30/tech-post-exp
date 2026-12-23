@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Build Web Apps With Any AI Model",
+      "kicker": "Repo 79 of 100",
+      "say": "Okay, here's something cool. You can build full stack web apps with any AI model you choose."
+    },
+    {
+      "kind": "content",
+      "headline": "Turn prompts into working web apps",
+      "body": "Describe an idea, pick any AI model, get a full stack application running in your browser.",
+      "say": "You type what you want, choose an AI model, and it builds a working web app right in your browser.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "20,234 GitHub stars",
+      "body": "MIT licence \u00b7 Written in TypeScript \u00b7 Since October 2024",
+      "say": "It has over 20 thousand stars on GitHub and uses the MIT licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "API keys stored in browser cookies",
+      "body": "API keys stored in browser cookies; WebContainers has commercial terms for enterprise use.",
+      "say": "Your API keys are stored in browser cookies and sent with requests, and the WebContainers technology has commercial licensing terms for enterprise use.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 79 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
