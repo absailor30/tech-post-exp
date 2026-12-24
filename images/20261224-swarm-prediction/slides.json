@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Predict Anything with Swarm",
+      "kicker": "Repo 80 of 100",
+      "say": "Here's one worth knowing... A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269."
+    },
+    {
+      "kind": "content",
+      "headline": "Predict Anything with Swarm",
+      "body": "Thousands of AI agents computer programs that act like people simulate real\u2011world data to forecast future scenarios",
+      "say": "Predict Anything with Swarm. Thousands of AI agents computer programs that act like people simulate real\u2011world data to forecast future scenarios",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "88,714 GitHub stars",
+      "body": "AGPL-3.0 licence \u00b7 Written in Python \u00b7 Since November 2025",
+      "say": "It has over 80 thousand stars on GitHub and uses the AGPL-3.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Run locally, watch ports",
+      "body": "Requires a .env file and ports 3000 and 5001 to run",
+      "say": "Run locally, watch ports. Requires a .env file and ports 3000 and 5001 to run",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 80 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
