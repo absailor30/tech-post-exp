@@ -133,3 +133,13 @@ never guess" norm established over many rounds of debugging.
   runs land in the evening slot and real news output is ~1 post/day, not 2.
 - **Git gotcha**: the Actions bot token cannot push commits that touch
   `.github/workflows/`. Never let a branch run push workflow-file history to main.
+
+## Owner's rule for reels (2026-12-24)
+
+Every reel that gets posted needs **narration and music**. A silent render is a
+draft: never publish it. Send the finished reel to the owner and get a yes
+before publishing anything made outside the normal pipeline. (A silent
+news-bulletin sample was posted on 24 Dec and the owner was rightly unhappy.)
+
+Instagram library/trending music cannot be attached through the publishing API;
+it can only be added when posting from the Instagram app.
