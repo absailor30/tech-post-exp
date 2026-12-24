@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "The AI rule they keep hidden",
+      "kicker": "forbidden",
+      "say": "The AI rule they keep hidden"
+    },
+    {
+      "kind": "content",
+      "headline": "Altman proposes new AI safety agency",
+      "body": "He wants a federal office to watch AI that could cause catastrophic harm.",
+      "say": "Altman proposes new AI safety agency. He wants a federal office to watch AI that could cause catastrophic harm.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Agency targets only powerful AI labs",
+      "body": "It would focus on systems that might threaten people, not everyday tools.",
+      "say": "Agency targets only powerful AI labs. It would focus on systems that might threaten people, not everyday tools.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Safety case required before AI advances",
+      "body": "Developers must prove their AI is safe before moving beyond limits.",
+      "say": "Safety case required before AI advances. Developers must prove their AI is safe before moving beyond limits.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Leaders urge slower AI progress",
+      "body": "Altman and peers say speed needs global coordination to avoid risks.",
+      "say": "Leaders urge slower AI progress. Altman and peers say speed needs global coordination to avoid risks.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI policy updates",
+      "body": "Stay informed on government actions that may shape AI tools you use.",
+      "say": "Follow for AI policy updates. Stay informed on government actions that may shape AI tools you use."
+    }
+  ]
+}
