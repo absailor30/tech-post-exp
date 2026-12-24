@@ -1263,6 +1263,22 @@
       "category": "coding",
       "note": "",
       "quickstart": "git clone https://github.com/stackblitz-labs/bolt.diy.git\ncd bolt.diy\npnpm install"
+    },
+    {
+      "repo": "666ghj/MiroFish",
+      "day": 80,
+      "media_id": "18115438703350527",
+      "opening": "under_a_minute",
+      "date": "2026-12-24",
+      "name": "666ghj/MiroFish",
+      "url": "https://github.com/666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
+      "stars": 88714,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "category": "agents",
+      "note": "Swarm-intelligence engine simulating thousands of AI agents to predict outcomes",
+      "quickstart": "npm run backend   # Start backend only\nnpm run frontend  # Start frontend only"
     }
   ],
   "skipped": [
