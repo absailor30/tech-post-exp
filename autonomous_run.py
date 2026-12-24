@@ -821,6 +821,10 @@ def already_posted_in_slot(slot):
         ts = d.get("ts", "")
         if not ts.startswith(today):
             continue
+        # Series posts have their own once-a-day guard. A late-running one
+        # lands after 09:00 UTC and must not use up the news slot.
+        if d.get("series") or "#100AIRepos" in d.get("caption", ""):
+            continue
         hour = int(ts[11:13])
         if any(name == slot and start <= hour < end for name, start, end in SLOTS):
             return True
@@ -1006,7 +1010,7 @@ def main(dry=False, force=False, series=False):
         slides=len(p["slides"]) + 2, caption=p["caption"], theme=theme,
         story_headline=story.get("headline", ""), story_url=story.get("url", ""),
         sources_covering=story.get("sources_covering", []),
-        source_count=story.get("source_count", 0))
+        source_count=story.get("source_count", 0), series=series)
     story["media_id"] = result["id"]
     # only now is the story genuinely "covered" (article text is too big to keep)
     record({k: v for k, v in story.items() if k != "article"})
