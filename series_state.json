@@ -1279,6 +1279,22 @@
       "category": "agents",
       "note": "Swarm-intelligence engine simulating thousands of AI agents to predict outcomes",
       "quickstart": "npm run backend   # Start backend only\nnpm run frontend  # Start frontend only"
+    },
+    {
+      "repo": "vllm-project/vllm",
+      "day": 81,
+      "media_id": "18673647454006302",
+      "opening": "did_you_know",
+      "date": "2026-12-25",
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars": 99563,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "local",
+      "note": "",
+      "quickstart": "uv pip install vllm\nvllm download-kernels  # precompiled kernels for faster startup"
     }
   ],
   "skipped": [
