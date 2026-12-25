@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Can you serve any AI model instantly?",
+      "kicker": "Repo 81 of 100",
+      "say": "Here's one worth knowing... A high-throughput and memory-efficient inference and serving engine for LLMs."
+    },
+    {
+      "kind": "content",
+      "headline": "High-throughput LLM serving engine",
+      "body": "Runs AI models quickly using less memory, works on many GPUs.",
+      "say": "High-throughput LLM serving engine. Runs AI models quickly using less memory, works on many GPUs",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "99,563 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Python \u00b7 Since February 2023",
+      "say": "It has over 90 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read licence before using",
+      "body": "Check README for usage limits and Apache terms.",
+      "say": "Read licence before using. Check README for usage limits and Apache terms",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 81 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
