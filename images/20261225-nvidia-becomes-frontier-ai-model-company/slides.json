@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "What nobody tells about Nvidia's chip rent",
+      "kicker": "insider_secret",
+      "say": "What nobody tells about Nvidia's chip rent"
+    },
+    {
+      "kind": "content",
+      "headline": "Nvidia declares frontier AI model company",
+      "body": "Huang announced Nvidia will be a frontier AI model company in his first post\u2011reinstatement interview.",
+      "say": "Nvidia declares frontier AI model company. Huang announced Nvidia will be a frontier AI model company in his first post\u2011reinstatement interview.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Rent chips, not sell where needed",
+      "body": "Huang said Nvidia will retain ownership and rent chips instead of selling them when end\u2011use concerns arise.",
+      "say": "Rent chips, not sell where needed. Huang said Nvidia will retain ownership and rent chips instead of selling them when end\u2011use concerns arise.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Five open\u2011model lines for multiple sectors",
+      "body": "The lineup includes Nemotron (language), Cosmos (physical AI), Groot (humanoid robots), Alpamayo (driving), and BioNeMo (biology).",
+      "say": "Five open\u2011model lines for multiple sectors. The lineup includes Nemotron (language), Cosmos (physical AI), Groot (humanoid robots), Alpamayo (driving), and BioNeMo (biology).",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "New compliance team tracks chip use",
+      "body": "Nvidia will appoint a chief compliance officer reporting to the board and hire intelligence veterans to monitor chip end\u2011use.",
+      "say": "New compliance team tracks chip use. Nvidia will appoint a chief compliance officer reporting to the board and hire intelligence veterans to monitor chip end\u2011use.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for AI business insights",
+      "body": "Stay updated on how AI changes work, money, and privacy.",
+      "say": "Follow for AI business insights. Stay updated on how AI changes work, money, and privacy."
+    }
+  ]
+}
