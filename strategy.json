@@ -4,17 +4,41 @@
   "format": "reel",
   "letter_animation": true,
   "banned_topics": [
-    "CLI tools", "terminal", "shell", "git", "lazygit", "fzf", "ripgrep",
-    "zoxide", "atuin", "jq", "bat", "eza", "fd", "tldr", "tmux", "starship",
-    "uv", "ruff", "pipx", "direnv", "mise", "Python syntax", "Python tips",
-    "virtualenv", "pathlib", "__slots__", "developer productivity tooling"
+    "CLI tools",
+    "terminal",
+    "shell",
+    "git",
+    "lazygit",
+    "fzf",
+    "ripgrep",
+    "zoxide",
+    "atuin",
+    "jq",
+    "bat",
+    "eza",
+    "fd",
+    "tldr",
+    "tmux",
+    "starship",
+    "uv",
+    "ruff",
+    "pipx",
+    "direnv",
+    "mise",
+    "Python syntax",
+    "Python tips",
+    "virtualenv",
+    "pathlib",
+    "__slots__",
+    "developer productivity tooling"
   ],
   "directives": [
     "Lead with the news. The first line names what happened and when.",
     "Explain what it changes for a normal person, not what the technology is.",
     "Never use an unexplained technical word. Explain it in the same sentence in everyday language.",
-    "Give an honest take, including the downside. Reviews must say what is bad, not only what is good."
+    "Give an honest take, including the downside. Reviews must say what is bad, not only what is good.",
+    "Start each reel with a headline naming the AI news and its relevance to non\u2011developers."
   ],
-  "updated": "2026-09-01",
-  "updated_by": "setup"
+  "updated": "2026-12-26",
+  "updated_by": "telegram"
 }
