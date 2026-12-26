@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Free AI coding tools in your browser",
+      "kicker": "Repo 82 of 100",
+      "say": "Here's one worth knowing... Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens)."
+    },
+    {
+      "kind": "content",
+      "headline": "Free AI coding tools in your browser",
+      "body": "Use Claude Code, Codex and six other AI tools for free with 1.3B+ tokens per month",
+      "say": "Free AI coding tools in your browser. Use Claude Code, Codex and six other AI tools for free with 1.3B+ tokens per month",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "82,104 GitHub stars",
+      "body": "Written in Python \u00b7 Since January 2026",
+      "say": "It has over 80 thousand stars on GitHub.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Check provider terms, limits may change",
+      "body": "Each provider sets its own free token limits and can remove access anytime",
+      "say": "Check provider terms, limits may change. Each provider sets its own free token limits and can remove access anytime",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 82 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
