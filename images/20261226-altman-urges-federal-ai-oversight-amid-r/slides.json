@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Who plays Sam Altman in the new AI movie?",
+      "kicker": "curiosity_gap",
+      "say": "Who plays Sam Altman in the new AI movie?"
+    },
+    {
+      "kind": "content",
+      "headline": "Altman demands federal AI oversight now",
+      "body": "He says artificial intelligence now outperforms humans in key ways, needing government direction.",
+      "say": "Altman demands federal AI oversight now. He says artificial intelligence now outperforms humans in key ways, needing government direction.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Proposed agency limits AI power, ensures access",
+      "body": "Agency would cap artificial intelligence power relative to people and give everyone technology benefits.",
+      "say": "Proposed agency limits AI power, ensures access. Agency would cap artificial intelligence power relative to people and give everyone technology benefits.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "OpenAI slowed AI progress to improve safety",
+      "body": "CEO says they reduced AI capability speed to focus on security and prevent harms.",
+      "say": "OpenAI slowed AI progress to improve safety. CEO says they reduced AI capability speed to focus on security and prevent harms.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Movie 'Artificial' stars Andrew Garfield as Altman",
+      "body": "Film shows OpenAI chief and other leaders, highlighting artificial intelligence's societal impact.",
+      "say": "Movie 'Artificial' stars Andrew Garfield as Altman. Film shows OpenAI chief and other leaders, highlighting artificial intelligence's societal impact.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for daily AI updates",
+      "body": "Stay informed on AI policy and tools that affect your life.",
+      "say": "Follow for daily AI updates. Stay informed on AI policy and tools that affect your life."
+    }
+  ]
+}
