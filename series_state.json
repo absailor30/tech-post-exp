@@ -1295,6 +1295,22 @@
       "category": "local",
       "note": "",
       "quickstart": "uv pip install vllm\nvllm download-kernels  # precompiled kernels for faster startup"
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "day": 82,
+      "media_id": "17874373689658790",
+      "opening": "found_this",
+      "date": "2026-12-26",
+      "name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": 82104,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "category": "router",
+      "note": "Proxy letting you use Claude Code/Codex free via alternate model providers",
+      "quickstart": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh"
     }
   ],
   "skipped": [
