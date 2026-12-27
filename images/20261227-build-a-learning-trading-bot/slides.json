@@ -1,0 +1,45 @@
+{
+ "theme": "dark",
+ "slides": [
+  {
+   "kind": "hook",
+   "headline": "Build a trading bot that learns",
+   "kicker": "BUILD IT",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "say": "Want a trading bot that learns? Three tools from this year, and the trap to avoid."
+  },
+  {
+   "kind": "content",
+   "headline": "Step 1: test your idea",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "body": "Vibe-Trading: describe a strategy in plain words and test it on past prices.",
+   "say": "Step one. Vibe Trading. Describe a strategy in plain words, and test it on past prices."
+  },
+  {
+   "kind": "content",
+   "headline": "Step 2: let it learn",
+   "url": "https://github.com/moss-site/moss-trade-bot-skills",
+   "body": "Moss Trade Bot Skills studies its winning and losing crypto trades in tests, then adjusts its settings.",
+   "say": "Step two. Moss trade bot skills. In tests, it studies its winning and losing crypto trades, then adjusts its own settings."
+  },
+  {
+   "kind": "content",
+   "headline": "Step 3: fake money first",
+   "url": "https://github.com/krakenfx/kraken-cli",
+   "body": "Kraken's command-line tool can paper trade at live prices. No account needed.",
+   "say": "Step three. Kraken's command line tool. Practise at live prices with pretend money. No account needed."
+  },
+  {
+   "kind": "content",
+   "headline": "The trap: memorising the past",
+   "body": "A bot can learn old prices by heart and still lose money. Test it on data it has never seen.",
+   "say": "Now the trap. A bot can learn old prices by heart, and still lose. Always test it on data it has never seen."
+  },
+  {
+   "kind": "cta",
+   "headline": "Save this build list",
+   "body": "Education only. Not financial advice.",
+   "say": "These don't plug together on their own, so start with step one. Save this. And remember, it's education, not financial advice."
+  }
+ ]
+}

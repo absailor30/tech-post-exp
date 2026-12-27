@@ -73,26 +73,26 @@ function stamp(s, cx, cy, ang, lt, t0, size = 52) {
   text(s, 0, size * .34, B8(size), INK, 'center', 3); ctx.restore();
 }
 // the source page itself, in a framed window that scrolls slowly through it
-function panel(x, y, w, h, frac, k) {
-  if (!SHOT || k <= 0) return;
+function panel(x, y, w, h, frac, k, img = SHOT, label = D.domain) {
+  if (!img || k <= 0) return;
   ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - eo(k)) * 60);
   ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(x + 10, y + 10, w, h);
   ctx.fillStyle = INK3; ctx.fillRect(x, y, w, 46); ctx.fillStyle = D.accent; ctx.fillRect(x, y, w, 6);
   [0, 1, 2].forEach(i => { ctx.fillStyle = GREY2; ctx.beginPath(); ctx.arc(x + 26 + i * 24, y + 27, 7, 0, 7); ctx.fill(); });
-  text(D.domain, x + 110, y + 34, MONO(20), GREY, 'left', 1);
-  const vh = h - 46, sc = w / SHOT.width, max = Math.max(0, SHOT.height - vh / sc);
-  ctx.drawImage(SHOT, 0, max * clamp(frac), SHOT.width, Math.min(SHOT.height, vh / sc), x, y + 46, w, Math.min(vh, SHOT.height * sc));
+  text(label, x + 110, y + 34, MONO(20), GREY, 'left', 1);
+  const vh = h - 46, sc = w / img.width, max = Math.max(0, img.height - vh / sc);
+  ctx.drawImage(img, 0, max * clamp(frac), img.width, Math.min(img.height, vh / sc), x, y + 46, w, Math.min(vh, img.height * sc));
   ctx.restore();
 }
 
 function sceneHook(sp, lt, t) {
   text(D.eyebrow, 84, 300, MONO(24), D.accent, 'left', 4);
-  const boxH = SHOT ? 520 : 800;
+  const img = sp.img || SHOT, boxH = img ? 520 : 800;
   const b = block(sp.headline, B8, 912, boxH, 170, 1.0);
   const split = Math.ceil(b.lines.length / 2);
   const y = lines(b, 84, 340, B8, i => i >= split && b.lines.length > 1 ? D.accent : '#FFFFFF', lt + .25, 0, .07);
-  if (SHOT) panel(84, Math.max(y + 70, 800), 912, 1400 - Math.max(y + 70, 800), seg(lt, 0, sp.b - sp.a) * .12, seg(lt, .25, .6));
-  stamp(D.stamp, 720, SHOT ? Math.max(y + 70, 800) - 8 : Math.min(y + 110, 1330), -6, lt, 1.0);
+  if (img) panel(84, Math.max(y + 70, 800), 912, 1400 - Math.max(y + 70, 800), seg(lt, 0, sp.b - sp.a) * .12, seg(lt, .25, .6), img, sp.label || D.domain);
+  stamp(D.stamp, 720, img ? Math.max(y + 70, 800) - 8 : Math.min(y + 110, 1330), -6, lt, 1.0);
 }
 function sceneContent(sp, lt, t, n) {
   const dur = sp.b - sp.a, fig = sp.figure;
@@ -106,14 +106,15 @@ function sceneContent(sp, lt, t, n) {
     const k = back(seg(lt, .1, .45)); ctx.save(); ctx.translate(144, y + 50); ctx.scale(clamp(k), clamp(k));
     ctx.fillStyle = D.accent; ctx.fillRect(-60, -50, 120, 100); text(String(n).padStart(2, '0'), 0, 27, B8(78), INK, 'center'); ctx.restore(); y += 140;
   }
-  const floor = SHOT ? 830 : 1300;
+  const img = sp.img || SHOT, floor = img ? 830 : 1300;
   const head = block(sp.headline, B8, 912, Math.max(120, (floor - y) * (fig ? .5 : .55)), fig ? 76 : 112, 1.04);
   y = lines(head, 84, y, B8, () => '#FFFFFF', lt, .2) + 26;
-  const body = block(sp.body, B6, 912, Math.max(100, floor - y), SHOT ? 50 : 62, 1.2);
+  const body = block(sp.body, B6, 912, Math.max(100, floor - y), img ? 50 : 62, 1.2);
   y = lines(body, 84, y, B6, () => PAPER, lt, .55, .1);
-  if (SHOT) {
-    const top = Math.max(y + 36, 860), from = (n - 1) / D.contentCount, to = n / D.contentCount;
-    panel(84, top, 912, 1305 - top, lerp(.1 + .85 * from, .1 + .85 * to, eio(seg(lt, 0, dur))), seg(lt, 0, .3));
+  if (img) {
+    // a scene's own page starts at its top; the shared page carries on from scene to scene
+    const top = Math.max(y + 36, 860), from = sp.img ? 0 : .1 + .85 * (n - 1) / D.contentCount, to = sp.img ? .08 : .1 + .85 * n / D.contentCount;
+    panel(84, top, 912, 1305 - top, lerp(from, to, eio(seg(lt, 0, dur))), seg(lt, 0, .3), img, sp.label || D.domain);
   }
 }
 function sceneCta(sp, lt) {
@@ -197,7 +198,9 @@ function draw(t) {
 async function setup(data) {
   D = data;
   await Promise.all([B8(40), B6(40), MONO(40)].map(f => document.fonts.load(f, 'Aa0')));
-  if (D.shot) SHOT = await new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = D.shot; });
+  const load = src => new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  if (D.shot) SHOT = await load(D.shot);
+  for (const s of D.scenes) if (s.shot) s.img = await load(s.shot);
   let n = 0;
   for (const s of D.scenes) if (s.kind === 'content') { s.n = ++n; s.figure = figure(s.headline) || figure(s.body); }
   D.contentCount = n;

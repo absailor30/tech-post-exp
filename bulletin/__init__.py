@@ -85,7 +85,8 @@ def _silence(path, secs=0.1):
     return path
 
 
-def build_bulletin(specs, url, out="reel.mp4", topic="", series=False, workdir=None):
+def build_bulletin(specs, url, out="reel.mp4", topic="", series=False, workdir=None, labels=None):
+    """A slide with its own "url" shows that page; labels overrides the on-screen wording."""
     from playwright.sync_api import sync_playwright
     tmp = Path(workdir) if workdir else Path(tempfile.mkdtemp(prefix="bulletin"))
     tmp.mkdir(parents=True, exist_ok=True)
@@ -116,6 +117,7 @@ def build_bulletin(specs, url, out="reel.mp4", topic="", series=False, workdir=N
             "eyebrow": f"{'100 AI REPOS' if series else 'AI NEWS'} · {today}",
             "source": f"SOURCE: {domain.upper()}" if domain else "",
         }
+        data.update(labels or {})
         with sync_playwright() as p:
             browser = webreel._launch(p)
             data["shot"] = None
@@ -124,6 +126,13 @@ def build_bulletin(specs, url, out="reel.mp4", topic="", series=False, workdir=N
                     data["shot"] = _capture(browser, url)
                 except Exception as e:
                     print(f"  [bulletin] no source-page panel ({e!r:.120})")
+            for spec, sc in zip(specs, scenes):
+                if spec.get("url"):
+                    try:
+                        sc["shot"] = _capture(browser, spec["url"])
+                        sc["label"] = spec["url"].split("//", 1)[1]
+                    except Exception as e:
+                        print(f"  [bulletin] no page panel for {spec['url']} ({e!r:.120})")
             page = browser.new_page(viewport={"width": rm.W, "height": rm.H})
             page.set_content(_page_html())
             page.evaluate("d => window.setup(d)", data)

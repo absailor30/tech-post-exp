@@ -1,0 +1,6 @@
+{
+ "topic": "Build a trading bot that learns",
+ "repost": true,
+ "caption": "Want a trading bot that learns? Here is a starting kit from tools released in 2026.\n\n1. Vibe-Trading (HKUDS): describe a strategy in plain words and test it on past prices.\n2. Moss Trade Bot Skills (moss-site): studies winning and losing crypto trades in tests and adjusts its settings.\n3. Kraken CLI (krakenfx): practise at live prices with pretend money.\n\nThe trap: a bot can memorise old prices and still lose. Test it on data it has never seen.\n\nThey are separate projects and do not plug together on their own. Education only, not financial advice. Crypto is risky and you can lose money.\n\n#AI #TradingBot #OpenSource #AlgoTrading #PaperTrading #AITools #Python #BuildInPublic",
+ "comment": "Which step should we go deeper on: testing, learning, or practising with fake money?"
+}
