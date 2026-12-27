@@ -68,10 +68,7 @@ def call_llm(prompt, max_tokens=900, tries=1):
     last = None
     for model in [MODEL, *FALLBACKS]:
         budget, attempt = max_tokens, 0
-        # thinking models spent minutes and the whole budget before answering
-        extra = {"chat_template_kwargs": {"enable_thinking": False}}
         while attempt < tries:
-            start = _time.time()
             try:
                 r = client.chat.completions.create(
                     model=model,
@@ -79,13 +76,11 @@ def call_llm(prompt, max_tokens=900, tries=1):
                               {"role": "user", "content": prompt}],
                     max_tokens=budget,
                     temperature=0.4,
-                    extra_body=extra,
                 )
                 u = r.usage
                 log("llm_call", model=model, prompt=prompt[:200],
                     input_tokens=u.prompt_tokens, output_tokens=u.completion_tokens)
                 text = r.choices[0].message.content
-                print(f"  [llm] {model} {_time.time() - start:.0f}s", flush=True)
                 if text and text.strip():
                     return text
                 # A reasoning model can spend the whole token budget thinking and hand back
@@ -99,9 +94,6 @@ def call_llm(prompt, max_tokens=900, tries=1):
                 break
             except Exception as e:                 # timeout / 410 EOL / 5xx
                 last = e
-                if extra and "400" in str(e):      # model rejects the no-thinking switch
-                    extra = None
-                    continue
                 print(f"  [llm] {model} failed: {e!r:.160}")
                 if "410" in str(e):                # retired: skip retry
                     break
