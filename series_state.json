@@ -1311,6 +1311,22 @@
       "category": "router",
       "note": "Proxy letting you use Claude Code/Codex free via alternate model providers",
       "quickstart": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh"
+    },
+    {
+      "repo": "continuedev/continue",
+      "day": 83,
+      "media_id": "18135795859883965",
+      "opening": "found_this",
+      "date": "2026-12-27",
+      "name": "continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "description": "open-source coding agent",
+      "stars": 36743,
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "category": "coding",
+      "note": "",
+      "quickstart": ""
     }
   ],
   "skipped": [
