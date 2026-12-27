@@ -823,7 +823,7 @@ def already_posted_in_slot(slot):
             continue
         # Series posts have their own once-a-day guard. A late-running one
         # lands after 09:00 UTC and must not use up the news slot.
-        if d.get("series") or "#100AIRepos" in d.get("caption", ""):
+        if d.get("series") or d.get("repost") or "#100AIRepos" in d.get("caption", ""):
             continue
         hour = int(ts[11:13])
         if any(name == slot and start <= hour < end for name, start, end in SLOTS):

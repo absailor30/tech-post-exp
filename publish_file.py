@@ -25,7 +25,7 @@ def main(folder):
     result = publish_reel(url, post["caption"])
     log("autonomous_post", media_id=result["id"], topic=post["topic"], format="reel",
         caption=post["caption"], story_url=post.get("story_url", ""),
-        video_path=f"{folder}/reel.mp4")
+        video_path=f"{folder}/reel.mp4", repost=post.get("repost", False))
     print(f"published reel, media id {result['id']}")
     post_seed_comment(result["id"], post["topic"], post["caption"], fixed=post.get("comment"))
 

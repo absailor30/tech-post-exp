@@ -15,6 +15,7 @@ re-reads on every run — so a steer takes effect on the very next post.
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -101,8 +102,15 @@ def parse_json(raw):
     return None
 
 
+# Typical replies to a failure alert. "Try again" once became a permanent directive.
+RETRY_REPLY = re.compile(r"^\W*(please\s+)?(try|run|post|do)?\s*(it\s+)?(again|retry)(\s+please)?\W*$", re.I)
+
+
 def handle_instruction(text):
     """Returns a reply string if this was an instruction, else None."""
+    if RETRY_REPLY.match(text):
+        return ("Noted. Nothing was changed. A failed post is retried automatically "
+                "by the next scheduled run, if one is left today.")
     st = load_strategy()
     verdict = parse_json(call_llm(
         CLASSIFY.format(text=text, current=json.dumps(st, indent=2)),
