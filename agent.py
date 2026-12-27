@@ -26,13 +26,11 @@ LOG = BASE / "log.jsonl"
 
 # NIM retires models without warning (qwen3-next EOL'd 2026-07-27 mid-service)
 # and free-tier endpoints intermittently hang. Try in order, fail fast, move on.
-# Probed on 2026-10-16 (llm_probe.py): nemotron-3-ultra-550b hangs for 136s+, nemotron-3-nano-30b is
-# retired (410), many others 404. These answered in 0.6-3s. Re-run the llm-probe workflow when it breaks again.
-MODEL = os.environ.get("NIM_MODEL", "nvidia/nemotron-3-ultra-550b-a55b")
+# Probed on 2026-12-27 (llm-probe workflow): the previous four were 404/410. These answered
+# in about a second. Re-run llm-probe when it breaks again.
+MODEL = os.environ.get("NIM_MODEL", "nvidia/nemotron-3.5-super-vl-120b-a12b")
 FALLBACKS = [
-    "nvidia/nemotron-3-super-120b-a12b",     # fast backup (answers in 1-3s)
-    "z-ai/glm-5.3",
-    "openai/gpt-oss-20b",
+    "qwen/qwen4-35b-a3b",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
 ]
 client = OpenAI(

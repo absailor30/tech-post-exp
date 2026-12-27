@@ -856,9 +856,16 @@ NEWS_WEB = os.environ.get("NEWS_WEB", "1") != "0"
 AGGREGATORS = ("techmeme.com", "news.ycombinator.com", "reddit.com")
 
 
-def render_reel(specs, web_url, out, theme, series):
-    """Article/repo scroll when there is a page to film; text-slide reel otherwise. A news
-    capture that fails (site blocks the headless browser) falls back, a series one must not."""
+def render_reel(specs, web_url, out, theme, series, topic=""):
+    """The news-bulletin template (news and repo series alike). If it errors, fall back to
+    the older styles: article/repo scroll when there is a page to film, text slides
+    otherwise. Set REEL_STYLE=classic to switch the bulletin off."""
+    if os.environ.get("REEL_STYLE", "bulletin") == "bulletin":
+        try:
+            from bulletin import build_bulletin
+            return build_bulletin(specs, web_url, out, topic=topic, series=series)
+        except Exception as e:
+            print(f"  [reel] bulletin template failed ({e!r:.200}); using the classic style")
     if web_url:
         from webreel import build_web_reel
         try:
@@ -973,14 +980,14 @@ def main(dry=False, force=False, series=False):
 
     print(f"topic: {p['topic']}\nslides: {len(files)}\ncaption:\n{p['caption']}\n")
     if dry:
-        render_reel(specs, web_url, outdir / "reel.mp4", theme, series)
+        render_reel(specs, web_url, outdir / "reel.mp4", theme, series, p["topic"])
         print(f"[dry run] rendered to {outdir}, nothing pushed or published")
         return
 
     # Reels only. Carousels reached 1-3 accounts each for the whole of August
     # and earned zero saves and zero shares — Instagram had stopped
     # distributing them entirely, so there is nothing to salvage there.
-    render_reel(specs, web_url, outdir / "reel.mp4", theme, series)
+    render_reel(specs, web_url, outdir / "reel.mp4", theme, series, p["topic"])
     rel_paths.append((outdir / "reel.mp4").relative_to(REPO_DIR).as_posix())
 
     if (REPO_DIR / "story_override.txt").exists():

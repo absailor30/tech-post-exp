@@ -143,3 +143,11 @@ news-bulletin sample was posted on 24 Dec and the owner was rightly unhappy.)
 
 Instagram library/trending music cannot be attached through the publishing API;
 it can only be added when posting from the Instagram app.
+
+## Reel template (2026-12-27): the news bulletin
+
+Owner's chosen template for news AND repo-series reels: `bulletin/` (template.js
+draws it, __init__.py narrates, films the source page and encodes). News is
+yellow, repos are teal. Illustrated presenter bottom right. It is the default in
+`render_reel`; `REEL_STYLE=classic` switches it off, and any template error falls
+back to the old styles.
