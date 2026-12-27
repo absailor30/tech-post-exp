@@ -1,10 +1,10 @@
 """Text-to-speech narration for Reels.
 
 Order: Kokoro (open source, Apache-2.0, runs on CPU, voice am_michael) -> NVIDIA
-Riva (only if NVIDIA_TTS_FUNCTION_ID is set) -> Microsoft edge-tts -> silence.
+Riva (only if NVIDIA_TTS_FUNCTION_ID is set) -> Microsoft edge-tts -> None.
 
-Best-effort by design: every failure returns None so the reel falls back to
-music-only exactly as before. A voice problem must never fail a post.
+Every backend failure returns None; the reel builder then stops the post, because
+the owner does not want silent reels published.
 """
 
 import asyncio

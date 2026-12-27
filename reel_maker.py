@@ -129,15 +129,15 @@ VOICE_PAD = 0.12    # tiny hold after the last word; the story keeps moving
 
 
 def _narrate(specs, tmp):
-    """[(clip_path, seconds)] per slide, or None if any slide fails."""
+    """[(clip_path, seconds)] per slide. Raises if any slide fails: a reel is never
+    posted without narration (owner's rule), the next scheduled run retries."""
     from voiceover import duration, narration_text, synth, tighten
     clips, words = [], 0
     for i, spec in enumerate(specs):
         text = narration_text(spec)
         path = synth(text, Path(tmp) / f"vo{i}")
         if not path:
-            print("  [voiceover] unavailable, building music-only reel")
-            return None
+            raise RuntimeError(f"narration failed on slide {i}: not posting a reel without voice")
         raw = duration(path)
         if spec.get("say"):            # series reels have a pace contract; news reels keep theirs
             path, secs, wpm = tighten(path, text)
@@ -163,8 +163,7 @@ def build_animated(specs, out="reel.mp4", workdir=None, theme=None,
 
     tmp = Path(workdir) if workdir else Path(tempfile.mkdtemp(prefix="reelframes"))
     tmp.mkdir(parents=True, exist_ok=True)
-    # Narration first: slide length must cover the spoken audio. All-or-nothing
-    # — if any slide's TTS fails the reel ships music-only, as before.
+    # Narration first: slide length must cover the spoken audio.
     clips = _narrate(specs, tmp) if narrate else None
     idx = 0
     voice = []
