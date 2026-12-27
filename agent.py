@@ -69,13 +69,14 @@ def call_llm(prompt, max_tokens=900, tries=1):
     import time as _time
     last = None
     for model in [MODEL, *FALLBACKS]:
-        for attempt in range(tries):
+        budget, attempt = max_tokens, 0
+        while attempt < tries:
             try:
                 r = client.chat.completions.create(
                     model=model,
                     messages=[{"role": "system", "content": SYSTEM},
                               {"role": "user", "content": prompt}],
-                    max_tokens=max_tokens,
+                    max_tokens=budget,
                     temperature=0.4,
                 )
                 u = r.usage
@@ -85,16 +86,20 @@ def call_llm(prompt, max_tokens=900, tries=1):
                 if text and text.strip():
                     return text
                 # A reasoning model can spend the whole token budget thinking and hand back
-                # content=None. That used to crash the run later (extract_plan on None);
-                # treat it as a failed model and move on to the next one.
+                # content=None. Give it one retry with double the room, then move on.
                 last = RuntimeError(f"{model} returned no content "
                                     f"(finish_reason={r.choices[0].finish_reason})")
-                print(f"  [llm] {last}; trying the next model")
+                print(f"  [llm] {last}")
+                if r.choices[0].finish_reason == "length" and budget == max_tokens:
+                    budget = max_tokens * 2
+                    continue
                 break
             except Exception as e:                 # timeout / 410 EOL / 5xx
                 last = e
+                print(f"  [llm] {model} failed: {e!r:.160}")
                 if "410" in str(e):                # retired: skip retry
                     break
+                attempt += 1
                 _time.sleep(10)
     raise last
 
