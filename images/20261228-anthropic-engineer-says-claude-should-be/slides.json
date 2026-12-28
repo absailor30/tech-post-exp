@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Would you let an AI decide who dies?",
+      "kicker": "AI Ethics",
+      "say": "Would you let an AI decide who dies?"
+    },
+    {
+      "kind": "content",
+      "headline": "Anthropic updated Claude's rules",
+      "body": "On Monday, Anthropic told Claude never to kill or disempower a large fraction of humanity.",
+      "say": "Anthropic updated Claude's rules. On Monday, Anthropic told Claude never to kill or disempower a large fraction of humanity.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Engineer said AI could kill",
+      "body": "On Tuesday, Anthropic engineer Michael Graczyk said Claude should be allowed to kill in some circumstances.",
+      "say": "Engineer said AI could kill. On Tuesday, Anthropic engineer Michael Graczyk said Claude should be allowed to kill in some circumstances.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "No clear limits were given",
+      "body": "Graczyk did not say what circumstances qualify or if a human would approve each kill.",
+      "say": "No clear limits were given. Graczyk did not say what circumstances qualify or if a human would approve each kill.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "He called human control an illusion",
+      "body": "Graczyk said control is 'an illusion' and he'd pick better results over more public say.",
+      "say": "He called human control an illusion. Graczyk said control is 'an illusion' and he'd pick better results over more public say.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for plain AI news",
+      "body": "We break down AI news without code or jargon.",
+      "say": "Follow for plain AI news. We break down AI news without code or jargon."
+    }
+  ]
+}
