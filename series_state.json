@@ -1327,6 +1327,22 @@
       "category": "coding",
       "note": "",
       "quickstart": ""
+    },
+    {
+      "repo": "safishamsi/graphify",
+      "day": 84,
+      "media_id": "18093154430717431",
+      "opening": "proof_stars",
+      "date": "2026-12-28",
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "stars": 165735,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "memory",
+      "note": "Turns codebases/docs into a queryable knowledge graph for AI coding assistants",
+      "quickstart": "uv tool install graphifyy   # recommended, isolated env (if 'graphify' isn't found after, run: uv tool update-shell)\npipx install graphifyy      # alternative\npip install graphifyy       # may need PATH setup, see Troubleshooting below"
     }
   ],
   "skipped": [
