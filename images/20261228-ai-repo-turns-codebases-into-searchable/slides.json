@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Turn codebases into searchable maps",
+      "kicker": "Repo 84 of 100",
+      "say": "Over 160 thousand people starred this GitHub project. It lets you turn codebases and documents into a searchable knowledge graph."
+    },
+    {
+      "kind": "content",
+      "headline": "Turn code into a map",
+      "body": "Turns codebases, docs and PDFs into a searchable map of how everything connects.",
+      "say": "This tool turns codebases, docs and PDFs into a searchable map of how everything connects...",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "165,735 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Python \u00b7 Since April 2026",
+      "say": "It has over 160 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Read the licence first",
+      "body": "Code stays on your machine. Documents and media may use an AI model or online service.",
+      "say": "Code stays on your machine, but media may use an AI model. Read the README and licence first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 84 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
