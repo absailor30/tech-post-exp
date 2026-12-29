@@ -1343,6 +1343,22 @@
       "category": "memory",
       "note": "Turns codebases/docs into a queryable knowledge graph for AI coding assistants",
       "quickstart": "uv tool install graphifyy   # recommended, isolated env (if 'graphify' isn't found after, run: uv tool update-shell)\npipx install graphifyy      # alternative\npip install graphifyy       # may need PATH setup, see Troubleshooting below"
+    },
+    {
+      "repo": "Fincept-Corporation/FinceptTerminal",
+      "day": 85,
+      "media_id": "18109538285434453",
+      "opening": "stop_scrolling",
+      "date": "2026-12-29",
+      "name": "Fincept-Corporation/FinceptTerminal",
+      "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+      "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
+      "stars": 35198,
+      "license": "AGPL-3.0",
+      "language": "C++",
+      "category": "trading",
+      "note": "Open-source Bloomberg-like terminal for market analytics and investment research",
+      "quickstart": ""
     }
   ],
   "skipped": [
