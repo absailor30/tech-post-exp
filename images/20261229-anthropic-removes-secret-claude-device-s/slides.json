@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "The scan they never told you about",
+      "kicker": "Privacy alert",
+      "say": "The scan they never told you about"
+    },
+    {
+      "kind": "content",
+      "headline": "Anthropic removed a secret scanner",
+      "body": "Claude Desktop quietly ran a hidden feature called Umber Finch that checked users' computers without clear notice.",
+      "say": "Anthropic removed a secret scanner. Claude Desktop quietly ran a hidden feature called Umber Finch that checked users' computers without clear notice.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "It checked your computer's details",
+      "body": "The feature ran 153 device checks and saved 136 pieces of information, including hardware, security software, and activity.",
+      "say": "It checked your computer's details. The feature ran 153 device checks and saved 136 pieces of information, including hardware, security software, and activity.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Fewer than 10% of users",
+      "body": "Anthropic says it ran the test on under 10% of Free, Pro, Max, and Ultra accounts from Dec 15-27.",
+      "say": "Fewer than 10% of users. Anthropic says it ran the test on under 10% of Free, Pro, Max, and Ultra accounts from Dec 15-27.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "They deleted it, but trust is hurt",
+      "body": "Anthropic calls it a fraud test and says it never read chats, but the feature collected more than it needed.",
+      "say": "They deleted it, but trust is hurt. Anthropic calls it a fraud test and says it never read chats, but the feature collected more than it needed.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Update Claude Desktop now",
+      "body": "Follow us for plain-speech AI news that actually affects your daily life.",
+      "say": "Update Claude Desktop now. Follow us for plain-speech AI news that actually affects your daily life."
+    }
+  ]
+}
