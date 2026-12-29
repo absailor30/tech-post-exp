@@ -35,8 +35,8 @@ def _page_html():
 
 
 def _capture(browser, url):
-    """Top of the source page as a tall JPEG data URL."""
-    page = browser.new_page(viewport={"width": 600, "height": 2600}, device_scale_factor=1.5)
+    """Top of the source page, laid out at phone width, as a tall JPEG data URL."""
+    page = browser.new_page(viewport={"width": 440, "height": 1500}, device_scale_factor=2.4)   # phone width: big text
     try:
         resp = page.goto(url, wait_until="domcontentloaded", timeout=60000)
         try:
@@ -53,7 +53,7 @@ def _capture(browser, url):
         top = page.evaluate("(()=>{const r=document.querySelector('article.markdown-body');"
                             "return r ? r.getBoundingClientRect().top + window.scrollY : 0})()")
         height = page.evaluate("document.documentElement.scrollHeight")
-        y = max(0, min(int(top) - 20, height - 2600))
+        y = max(0, min(int(top) - 20, height - 1500))
         page.evaluate(f"window.scrollTo(0,{y})")
         webreel.clear_banners(page, once=True)
         shot = page.screenshot(type="jpeg", quality=88)

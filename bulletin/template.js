@@ -73,26 +73,52 @@ function stamp(s, cx, cy, ang, lt, t0, size = 52) {
   text(s, 0, size * .34, B8(size), INK, 'center', 3); ctx.restore();
 }
 // the source page itself, in a framed window that scrolls slowly through it
+const PX = 30, PW = 1020, PBOT = 1520;   // the page window
 function panel(x, y, w, h, frac, k, img = SHOT, label = D.domain) {
   if (!img || k <= 0) return;
   ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - eo(k)) * 60);
   ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(x + 10, y + 10, w, h);
-  ctx.fillStyle = INK3; ctx.fillRect(x, y, w, 46); ctx.fillStyle = D.accent; ctx.fillRect(x, y, w, 6);
-  [0, 1, 2].forEach(i => { ctx.fillStyle = GREY2; ctx.beginPath(); ctx.arc(x + 26 + i * 24, y + 27, 7, 0, 7); ctx.fill(); });
-  text(label, x + 110, y + 34, MONO(20), GREY, 'left', 1);
-  const vh = h - 46, sc = w / img.width, max = Math.max(0, img.height - vh / sc);
-  ctx.drawImage(img, 0, max * clamp(frac), img.width, Math.min(img.height, vh / sc), x, y + 46, w, Math.min(vh, img.height * sc));
+  ctx.fillStyle = INK3; ctx.fillRect(x, y, w, 56); ctx.fillStyle = D.accent; ctx.fillRect(x, y, w, 6);
+  [0, 1, 2].forEach(i => { ctx.fillStyle = GREY2; ctx.beginPath(); ctx.arc(x + 28 + i * 26, y + 32, 8, 0, 7); ctx.fill(); });
+  text(label, x + 116, y + 40, MONO(label.length > 46 ? 20 : 24), GREY, 'left', 1);
+  const vh = h - 56, sc = w / img.width, max = Math.max(0, img.height - vh / sc);
+  ctx.drawImage(img, 0, max * clamp(frac), img.width, Math.min(img.height, vh / sc), x, y + 56, w, Math.min(vh, img.height * sc));
   ctx.restore();
+}
+// under the page window: the section chip and the source / disclaimer line
+function footer() {
+  const tabW = tw(D.tab, B8(32), 2) + 44;
+  ctx.fillStyle = D.accent; ctx.fillRect(PX, 1542, tabW, 52); text(D.tab, PX + 22, 1580, B8(32), INK, 'left', 2);
+  text(D.source, PX + tabW + 20, 1577, MONO(19), GREY, 'left', 1);
 }
 
 function sceneHook(sp, lt, t) {
-  text(D.eyebrow, 84, 300, MONO(24), D.accent, 'left', 4);
-  const img = sp.img || SHOT, boxH = img ? 520 : 800;
-  const b = block(sp.headline, B8, 912, boxH, 170, 1.0);
+  const img = sp.img || SHOT;
+  text(D.eyebrow, img ? 50 : 84, img ? 248 : 300, MONO(24), D.accent, 'left', 4);
+  const b = block(sp.headline, B8, img ? 980 : 912, img ? 400 : 800, img ? 140 : 170, 1.0);
   const split = Math.ceil(b.lines.length / 2);
-  const y = lines(b, 84, 340, B8, i => i >= split && b.lines.length > 1 ? D.accent : '#FFFFFF', lt + .25, 0, .07);
-  if (img) panel(84, Math.max(y + 70, 800), 912, 1400 - Math.max(y + 70, 800), seg(lt, 0, sp.b - sp.a) * .12, seg(lt, .25, .6), img, sp.label || D.domain);
-  stamp(D.stamp, 720, img ? Math.max(y + 70, 800) - 8 : Math.min(y + 110, 1330), -6, lt, 1.0);
+  const y = lines(b, img ? 50 : 84, img ? 272 : 340, B8, i => i >= split && b.lines.length > 1 ? D.accent : '#FFFFFF', lt + .25, 0, .07);
+  const top = Math.max(y + 40, 600);
+  if (img) { panel(PX, top, PW, PBOT - top, seg(lt, 0, sp.b - sp.a) * .04, seg(lt, .25, .6), img, sp.label || D.domain); footer(); }
+  stamp(D.stamp, 840, img ? top - 6 : Math.min(y + 110, 1330), -6, lt, 1.0);
+}
+function scenePage(sp, lt, n, img) {
+  const dur = sp.b - sp.a, fig = sp.figure;
+  let y = 222;
+  if (fig) {
+    const size = Math.min(180, Math.floor(180 * 980 / tw(fig, B8(180))));
+    text(fig, 50, y + size * .86, B8(size), D.accent); y += size + 10;
+  } else {
+    ctx.fillStyle = D.accent; ctx.fillRect(PX, 118, 96, 66); text(String(n).padStart(2, '0'), PX + 48, 169, B8(52), INK, 'center');
+  }
+  const head = block(sp.headline, B8, 980, 160, fig ? 58 : 78, 1.02);
+  y = lines(head, 50, y, B8, () => '#FFFFFF', lt, .15) + 16;
+  const body = block(sp.body, B6, 980, 180, 44, 1.18);
+  y = lines(body, 50, y, B6, () => PAPER, lt, .4, .08);
+  // a scene's own page starts at its top; the shared page carries on from scene to scene
+  const top = Math.max(y + 24, 540), from = sp.img ? 0 : .1 + .85 * (n - 1) / D.contentCount, to = sp.img ? .1 : .1 + .85 * n / D.contentCount;
+  panel(PX, top, PW, PBOT - top, lerp(from, to, eio(seg(lt, 0, dur))), seg(lt, 0, .3), img, sp.label || D.domain);
+  footer();
 }
 function sceneContent(sp, lt, t, n) {
   const dur = sp.b - sp.a, fig = sp.figure;
@@ -106,16 +132,11 @@ function sceneContent(sp, lt, t, n) {
     const k = back(seg(lt, .1, .45)); ctx.save(); ctx.translate(144, y + 50); ctx.scale(clamp(k), clamp(k));
     ctx.fillStyle = D.accent; ctx.fillRect(-60, -50, 120, 100); text(String(n).padStart(2, '0'), 0, 27, B8(78), INK, 'center'); ctx.restore(); y += 140;
   }
-  const img = sp.img || SHOT, floor = img ? 830 : 1300;
+  const floor = 1300;
   const head = block(sp.headline, B8, 912, Math.max(120, (floor - y) * (fig ? .5 : .55)), fig ? 76 : 112, 1.04);
   y = lines(head, 84, y, B8, () => '#FFFFFF', lt, .2) + 26;
-  const body = block(sp.body, B6, 912, Math.max(100, floor - y), img ? 50 : 62, 1.2);
+  const body = block(sp.body, B6, 912, Math.max(100, floor - y), 62, 1.2);
   y = lines(body, 84, y, B6, () => PAPER, lt, .55, .1);
-  if (img) {
-    // a scene's own page starts at its top; the shared page carries on from scene to scene
-    const top = Math.max(y + 36, 860), from = sp.img ? 0 : .1 + .85 * (n - 1) / D.contentCount, to = sp.img ? .08 : .1 + .85 * n / D.contentCount;
-    panel(84, top, 912, 1305 - top, lerp(from, to, eio(seg(lt, 0, dur))), seg(lt, 0, .3), img, sp.label || D.domain);
-  }
 }
 function sceneCta(sp, lt) {
   const k = back(seg(lt, .05, .5)); ctx.save(); ctx.translate(540, 450); ctx.scale(clamp(k, 0, 1.15), clamp(k, 0, 1.15)); ctx.translate(-540, -450); plate(540, 450, 1.0); ctx.restore();
@@ -178,6 +199,7 @@ function scene(i, t) {
   ctx.save(); background(t);
   if (sp.kind === 'hook') sceneHook(sp, lt, t);
   else if (sp.kind === 'cta') sceneCta(sp, lt);
+  else if (sp.img || SHOT) scenePage(sp, lt, sp.n, sp.img || SHOT);
   else { sceneContent(sp, lt, t, sp.n); strap(lt, sp.n === 1); }
   ctx.restore();
 }
