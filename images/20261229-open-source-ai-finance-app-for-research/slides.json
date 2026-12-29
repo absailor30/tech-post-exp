@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "A finance app with AI inside",
+      "kicker": "Repo 85 of 100",
+      "say": "Stop scrolling... you can research markets and make investment decisions with AI tools."
+    },
+    {
+      "kind": "content",
+      "headline": "Research markets with AI",
+      "body": "This tool lets you explore stocks, economics and investment data in one desktop app.",
+      "say": "This tool puts stock research, economic data and AI analysis in one desktop app.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "35,198 GitHub stars",
+      "body": "AGPL-3.0 licence \u00b7 Written in C++ \u00b7 Since August 2024",
+      "say": "It has over 30 thousand stars on GitHub and uses the AGPL-3.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Not financial advice",
+      "body": "It is for research, not financial advice. The licence requires sharing changes if you distribute modified copies.",
+      "say": "Use it for research, not financial advice. The licence requires sharing changes if you distribute modified copies.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 85 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
