@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "One address for 100+ AI models",
+      "kicker": "Repo 86 of 100",
+      "say": "Send this to a friend who'd love to reach over 100 AI models through one address, with spending tracked."
+    },
+    {
+      "kind": "content",
+      "headline": "One door to over a hundred AIs",
+      "body": "Free tool that connects OpenAI, Anthropic, Gemini, Bedrock and Azure through one address.",
+      "say": "It's free for anyone to use... and it plugs over a hundred AI models into one address.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "66,400 GitHub stars",
+      "body": "Written in Python \u00b7 Since July 2023",
+      "say": "It has over 60 thousand stars on GitHub.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Licence unclear \u2014 read it first",
+      "body": "The licence is not clearly stated, and the README assumes coding comfort.",
+      "say": "One catch... the licence isn't clearly stated. Read the README and licence first.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 86 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
