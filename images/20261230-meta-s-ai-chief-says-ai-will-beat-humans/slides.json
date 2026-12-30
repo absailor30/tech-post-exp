@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Can AI start a business better than you?",
+      "kicker": "AI business",
+      "say": "Can AI start a business better than you?"
+    },
+    {
+      "kind": "content",
+      "headline": "Meta's AI chief made a bold claim",
+      "body": "The New York Times reported Tuesday that Meta's top artificial intelligence executive said AI will outperform humans at building businesses.",
+      "say": "Meta's AI chief made a bold claim. The New York Times reported Tuesday that Meta's top artificial intelligence executive said AI will outperform humans at building businesses.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "It clashes with Meta's public story",
+      "body": "Mark Zuckerberg has said artificial intelligence should empower workers, not replace them. The private remarks paint a different picture.",
+      "say": "It clashes with Meta's public story. Mark Zuckerberg has said artificial intelligence should empower workers, not replace them. The private remarks paint a different picture.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Your job and money could shift",
+      "body": "He said Meta could hollow out the economy, and governments might redistribute artificial intelligence wealth, maybe like Norway.",
+      "say": "Your job and money could shift. He said Meta could hollow out the economy, and governments might redistribute artificial intelligence wealth, maybe like Norway.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "He insulted people, then apologized",
+      "body": "Wang called humans stupid and used offensive language, then apologized on X, calling it dumb and wrong.",
+      "say": "He insulted people, then apologized. Wang called humans stupid and used offensive language, then apologized on X, calling it dumb and wrong.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for plain AI news",
+      "body": "We explain what artificial intelligence changes for regular people, no code, no jargon.",
+      "say": "Follow for plain AI news. We explain what artificial intelligence changes for regular people, no code, no jargon."
+    }
+  ]
+}
