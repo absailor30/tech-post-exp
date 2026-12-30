@@ -13,7 +13,7 @@
  .rel{margin-top:8px;font-size:13px;color:#586069} footer{padding:10px 40px 30px;color:#6a737d;font-size:12px}
 </style></head><body>
 <header><h1>100 AI Repos Worth Knowing</h1>
-<p>Days 1&ndash;85 so far &middot; updated 29 Dec 2026 &middot; a new repo every day, in plain words</p>
+<p>Days 1&ndash;86 so far &middot; updated 30 Dec 2026 &middot; a new repo every day, in plain words</p>
 <p class="rule">Repos are added to this list on the day they are revealed &mdash; check back daily.</p></header>
 <div class="wrap"><section class="card">
   <div class="day">DAY 1</div>
@@ -27,7 +27,7 @@
   <p class="desc">Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</p>
   <div class="meta">30,304 stars · MIT · JavaScript</div>
   <div class="note">Free local AI router connecting coding agents to 40+ LLM providers with fallback</div><div class="lbl">Quick start (from the README)</div><pre>npm install -g 9router
-9router</pre><div class="rel">Also in the series: cheaper-inference/OmniRoute, Alishahryar1/free-claude-code</div>
+9router</pre><div class="rel">Also in the series: cheaper-inference/OmniRoute, Alishahryar1/free-claude-code, BerriAI/litellm</div>
 </section><section class="card">
   <div class="day">DAY 3</div>
   <h2><a href="https://github.com/elder-plinius/CL4R1T4S">elder-plinius/CL4R1T4S</a></h2>
@@ -371,7 +371,7 @@ export LD_LIBRARY_PATH=$(python3 -c &#x27;import os, nvidia.cublas, nvidia.cudnn
   <div class="note">Free AI gateway routing coding agents to 231+ LLM providers with fallback</div><div class="lbl">Quick start (from the README)</div><pre>curl http://localhost:20128/v1/chat/completions \
   -H &quot;Authorization: Bearer YOUR_OMNIROUTE_KEY&quot; \
   -H &quot;Content-Type: application/json&quot; \
-  -d &#x27;{&quot;model&quot;:&quot;auto&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;Hello!&quot;}]}&#x27;</pre><div class="rel">Also in the series: decolua/9router, Alishahryar1/free-claude-code</div>
+  -d &#x27;{&quot;model&quot;:&quot;auto&quot;,&quot;messages&quot;:[{&quot;role&quot;:&quot;user&quot;,&quot;content&quot;:&quot;Hello!&quot;}]}&#x27;</pre><div class="rel">Also in the series: decolua/9router, Alishahryar1/free-claude-code, BerriAI/litellm</div>
 </section><section class="card">
   <div class="day">DAY 54</div>
   <h2><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></h2>
@@ -558,7 +558,7 @@ vllm download-kernels  # precompiled kernels for faster startup</pre><div class=
   <h2><a href="https://github.com/Alishahryar1/free-claude-code">Alishahryar1/free-claude-code</a></h2>
   <p class="desc">Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</p>
   <div class="meta">82,104 stars · NOASSERTION · Python</div>
-  <div class="note">Proxy letting you use Claude Code/Codex free via alternate model providers</div><div class="lbl">Quick start (from the README)</div><pre>curl -fsSL &quot;https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh&quot; | sh</pre><div class="rel">Also in the series: decolua/9router, cheaper-inference/OmniRoute</div>
+  <div class="note">Proxy letting you use Claude Code/Codex free via alternate model providers</div><div class="lbl">Quick start (from the README)</div><pre>curl -fsSL &quot;https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh&quot; | sh</pre><div class="rel">Also in the series: decolua/9router, cheaper-inference/OmniRoute, BerriAI/litellm</div>
 </section><section class="card">
   <div class="day">DAY 83</div>
   <h2><a href="https://github.com/continuedev/continue">continuedev/continue</a></h2>
@@ -579,6 +579,18 @@ pip install graphifyy       # may need PATH setup, see Troubleshooting below</pr
   <p class="desc">FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.</p>
   <div class="meta">35,198 stars · AGPL-3.0 · C++</div>
   <div class="note">Open-source Bloomberg-like terminal for market analytics and investment research</div><div class="rel">Also in the series: openbq-org/OpenBB, TauricResearch/TradingAgents, AI4Finance-Foundation/FinGPT</div>
+</section><section class="card">
+  <div class="day">DAY 86</div>
+  <h2><a href="https://github.com/BerriAI/litellm">BerriAI/litellm</a></h2>
+  <p class="desc">The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</p>
+  <div class="meta">66,400 stars · NOASSERTION · Python</div>
+  <div class="lbl">Quick start (from the README)</div><pre>git clone https://github.com/BerriAI/litellm.git
+cd litellm
+make install-dev    # Install development dependencies
+make format         # Format your code
+make lint           # Run all linting checks
+make test-unit      # Run unit tests
+make format-check   # Check formatting only</pre><div class="rel">Also in the series: decolua/9router, cheaper-inference/OmniRoute, Alishahryar1/free-claude-code</div>
 </section></div>
 <footer>Facts (stars, licence) are from GitHub on the day each repo was posted. Always read a project's own README and licence before relying on it. Not financial advice for any trading-related project.</footer>
 </body></html>

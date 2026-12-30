@@ -1359,6 +1359,22 @@
       "category": "trading",
       "note": "Open-source Bloomberg-like terminal for market analytics and investment research",
       "quickstart": ""
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "day": 86,
+      "media_id": "18069944897678159",
+      "opening": "send_friend",
+      "date": "2026-12-30",
+      "name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "stars": 66400,
+      "license": "NOASSERTION",
+      "language": "Python",
+      "category": "router",
+      "note": "",
+      "quickstart": "git clone https://github.com/BerriAI/litellm.git\ncd litellm\nmake install-dev    # Install development dependencies\nmake format         # Format your code\nmake lint           # Run all linting checks\nmake test-unit      # Run unit tests\nmake format-check   # Check formatting only"
     }
   ],
   "skipped": [
