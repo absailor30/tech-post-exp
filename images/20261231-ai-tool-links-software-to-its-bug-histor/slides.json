@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Check old bugs before AI edits",
+      "kicker": "Repo 87 of 100",
+      "say": "What if I told you... you could lets AI coding assistants check a program's past bugs before they edit?"
+    },
+    {
+      "kind": "content",
+      "headline": "Remembers every old bug",
+      "body": "It keeps a local record of past bugs, changes, team decisions and production errors.",
+      "say": "It keeps a local record of past bugs, changes, team decisions and production errors.",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "8,727 GitHub stars",
+      "body": "AGPL-3.0 licence \u00b7 Written in Python \u00b7 Since March 2026",
+      "say": "It has over 8 thousand stars on GitHub and uses the AGPL-3.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "AI edits can cost money",
+      "body": "AI review costs about 20 cents per proposed change; the first three are free.",
+      "say": "AI review costs about 20 cents per proposed change; the first three are free.",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 87 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
