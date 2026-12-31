@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Late night. Engineers pasted Claude answers into Grok.",
+      "kicker": "AI drama",
+      "say": "Late night. Engineers pasted Claude answers into Grok."
+    },
+    {
+      "kind": "content",
+      "headline": "SpaceX used Claude to train Grok",
+      "body": "For over a year, SpaceX used Anthropic's Claude answers to improve its Grok chatbot, per The New York Times.",
+      "say": "SpaceX used Claude to train Grok. For over a year, SpaceX used Anthropic's Claude answers to improve its Grok chatbot, per The New York Times.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "It broke Anthropic's rules",
+      "body": "Anthropic bans using its AI, or artificial intelligence, to train rivals. SpaceX allegedly did it anyway.",
+      "say": "It broke Anthropic's rules. Anthropic bans using its AI, or artificial intelligence, to train rivals. SpaceX allegedly did it anyway.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Hundreds lost access. Projects shut down.",
+      "body": "SpaceX ended projects with hundreds of workers after Anthropic complained. Some engineers were permanently cut off from Claude.",
+      "say": "Hundreds lost access. Projects shut down. SpaceX ended projects with hundreds of workers after Anthropic complained. Some engineers were permanently cut off from Claude.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Your AI tools may cut corners",
+      "body": "Big AI, or artificial intelligence, firms sometimes ignore each other's rules. That means your chatbot could be built on shortcuts.",
+      "say": "Your AI tools may cut corners. Big AI, or artificial intelligence, firms sometimes ignore each other's rules. That means your chatbot could be built on shortcuts.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Follow for plain AI news",
+      "body": "We explain AI news without code so you can keep up.",
+      "say": "Follow for plain AI news. We explain AI news without code so you can keep up."
+    }
+  ]
+}
