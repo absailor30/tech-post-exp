@@ -1375,6 +1375,22 @@
       "category": "router",
       "note": "",
       "quickstart": "git clone https://github.com/BerriAI/litellm.git\ncd litellm\nmake install-dev    # Install development dependencies\nmake format         # Format your code\nmake lint           # Run all linting checks\nmake test-unit      # Run unit tests\nmake format-check   # Check formatting only"
+    },
+    {
+      "repo": "repowise-dev/repowise",
+      "day": 87,
+      "media_id": "17986289130137217",
+      "opening": "what_if",
+      "date": "2026-12-31",
+      "name": "repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise",
+      "description": "More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.",
+      "stars": 8727,
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "category": "coding",
+      "note": "Codebase intelligence tool: health scores, docs, dead code detection via MCP",
+      "quickstart": "uv tool install repowise          # or: pipx install repowise\ncd /path/to/your/repo\nrepowise init --yes --no-prose    # builds the index and connects Claude Code. No key, no spend.\nrepowise serve                    # opens the local dashboard (needs Node 20+)"
     }
   ],
   "skipped": [
