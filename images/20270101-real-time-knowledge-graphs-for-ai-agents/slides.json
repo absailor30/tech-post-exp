@@ -1,0 +1,41 @@
+{
+  "theme": "light",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "AI agents that track facts as they change",
+      "kicker": "Repo 88 of 100",
+      "say": "Here's one worth knowing... Build Real-Time Knowledge Graphs for AI Agents."
+    },
+    {
+      "kind": "content",
+      "headline": "Real-time knowledge graphs for AI",
+      "body": "It maps facts and connections for AI agents, updating as new information arrives.",
+      "say": "Real-time knowledge graphs for AI. It maps facts and connections for AI agents, updating as new information arrives",
+      "idx": 2,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "34,092 GitHub stars",
+      "body": "Apache-2.0 licence \u00b7 Written in Python \u00b7 Since August 2024",
+      "say": "It has over 30 thousand stars on GitHub and uses the Apache-2.0 licence.",
+      "idx": 3,
+      "total": 5
+    },
+    {
+      "kind": "content",
+      "headline": "Not a ready-made app",
+      "body": "It's a framework: you supply the database and AI model yourself.",
+      "say": "Not a ready-made app. It's a framework: you supply the database and AI model yourself",
+      "idx": 4,
+      "total": 5
+    },
+    {
+      "kind": "cta",
+      "headline": "Save \u00b7 Share \u00b7 Follow",
+      "body": "Full list: link in bio",
+      "say": "That was Day 88 of 100. Save this, send it to a friend, and follow, or you might not see us again. The full list is in my bio."
+    }
+  ]
+}
