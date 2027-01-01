@@ -1391,6 +1391,22 @@
       "category": "coding",
       "note": "Codebase intelligence tool: health scores, docs, dead code detection via MCP",
       "quickstart": "uv tool install repowise          # or: pipx install repowise\ncd /path/to/your/repo\nrepowise init --yes --no-prose    # builds the index and connects Claude Code. No key, no spend.\nrepowise serve                    # opens the local dashboard (needs Node 20+)"
+    },
+    {
+      "repo": "getzep/graphiti",
+      "day": 88,
+      "media_id": "18211819402378871",
+      "opening": "free_open",
+      "date": "2027-01-01",
+      "name": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "description": "Build Real-Time Knowledge Graphs for AI Agents",
+      "stars": 34092,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "category": "memory",
+      "note": "",
+      "quickstart": "pip install graphiti-core"
     }
   ],
   "skipped": [
