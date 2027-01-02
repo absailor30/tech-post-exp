@@ -1,0 +1,49 @@
+{
+  "theme": "dark",
+  "slides": [
+    {
+      "kind": "hook",
+      "headline": "Your private conversation may be in a hacker's hands",
+      "kicker": "AI privacy breach",
+      "say": "Your private conversation may be in a hacker's hands"
+    },
+    {
+      "kind": "content",
+      "headline": "Plaud reports a data breach",
+      "body": "The company says a hacker accessed certain recordings, transcriptions, and AI summaries from some customer accounts.",
+      "say": "Plaud reports a data breach. The company says a hacker accessed certain recordings, transcriptions, and AI summaries from some customer accounts.",
+      "idx": 2,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Discovered on December 15",
+      "body": "Plaud found the breach on December 15 and says the unauthorized access has been fixed.",
+      "say": "Discovered on December 15. Plaud found the breach on December 15 and says the unauthorized access has been fixed.",
+      "idx": 3,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Your voice recording could be exposed",
+      "body": "If you were affected, a hacker may have a recording and summary of what you said.",
+      "say": "Your voice recording could be exposed. If you were affected, a hacker may have a recording and summary of what you said.",
+      "idx": 4,
+      "total": 6
+    },
+    {
+      "kind": "content",
+      "headline": "Free months won't fix privacy",
+      "body": "Plaud gives affected users 90 days of free membership, but has no evidence data was misused.",
+      "say": "Free months won't fix privacy. Plaud gives affected users 90 days of free membership, but has no evidence data was misused.",
+      "idx": 5,
+      "total": 6
+    },
+    {
+      "kind": "cta",
+      "headline": "Check if you were affected",
+      "body": "Follow for plain-language AI news and privacy alerts that affect everyday people.",
+      "say": "Check if you were affected. Follow for plain-language AI news and privacy alerts that affect everyday people."
+    }
+  ]
+}
