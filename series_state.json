@@ -1407,6 +1407,22 @@
       "category": "memory",
       "note": "",
       "quickstart": "pip install graphiti-core"
+    },
+    {
+      "repo": "imgly/videoclipper",
+      "day": 89,
+      "media_id": "18256192039311796",
+      "opening": "wait_what",
+      "date": "2027-01-02",
+      "name": "imgly/videoclipper",
+      "url": "https://github.com/imgly/videoclipper",
+      "description": "Turns long video into short videos - fully automated",
+      "stars": 48,
+      "license": "",
+      "language": "TypeScript",
+      "category": "video",
+      "note": "Fully automated tool that turns long videos into short clips",
+      "quickstart": "git clone https://github.com/niclas-pfeifer/video-clipper.git\ncd video-clipper\nnpm install"
     }
   ],
   "skipped": [
